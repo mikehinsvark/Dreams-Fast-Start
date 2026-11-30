@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "path": "/Top10/",
+      "title": "Dreams Resource Hub"
+    },
+    {
+      "path": "/Top10/resources/business/",
+      "title": "Business Solutions"
+    },
+    {
+      "path": "/Top10/resources/renewals/",
+      "title": "Renewals"
+    },
+    {
+      "path": "/Top10/resources/training/",
+      "title": "Training"
+    },
+    {
+      "path": "/Top10/resources/ai/",
+      "title": "AI & Productivity"
+    },
+    {
+      "path": "/Top10/resources/health/",
+      "title": "Health & Benefits"
+    },
+    {
+      "path": "/Top10/resources/calculators/",
+      "title": "Calculators"
+    }
+  ]
+}
