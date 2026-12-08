@@ -1,0 +1,77 @@
+/* Keep the four opening resources in two rows, even on the widest screens. */
+#discover .portfolio-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+#discover .featured-tool { scroll-margin-top: 90px; }
+#discover .featured-tool .card-img-wrap {
+  display: grid;
+  grid-template-rows: 36px minmax(0, 1fr);
+  aspect-ratio: 3 / 4;
+  min-height: 0;
+  background: #051526;
+}
+#discover .featured-tool .card-img-wrap img {
+  grid-row: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+#discover .featured-tool .card-num {
+  top: 6px;
+  left: 10px;
+  padding: 2px 8px;
+  font-size: 14px;
+  line-height: 20px;
+}
+#discover .featured-tool .card-body { padding: 24px; }
+#discover .featured-tool .eyebrow {
+  font-size: 12px;
+  letter-spacing: .12em;
+  margin-bottom: 12px;
+}
+#discover .featured-tool .card-title {
+  font-size: clamp(24px, 2.1vw, 28px);
+  line-height: 1.2;
+}
+#discover .featured-tool .card-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+#discover .featured-tool .tool-note {
+  font-size: 14px;
+  color: #a0b8ce;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+#discover .featured-tool .card-link {
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 48px;
+}
+#discover .randd-tool { border-color: #456746; }
+#discover .randd-tool .card-img-wrap { background: #041e19; }
+#discover .randd-tool .eyebrow { color: #eacd80; }
+#discover .randd-tool:hover { border-color: #eacd80; }
+#discover .health-tool { border-color: #256979; }
+#discover .health-tool:hover { border-color: #30e5d2; }
+
+@media (min-width: 1150px) {
+  #discover .card {
+    display: grid;
+    grid-template-columns: 42% 58%;
+  }
+  #discover .card-body { padding: 24px; }
+  #discover .card-title { font-size: 20px; }
+  #discover .card-desc { font-size: 14px; line-height: 1.85; }
+  #discover .featured-tool .card-img-wrap { aspect-ratio: auto; }
+  #discover .featured-tool .card-title { font-size: clamp(24px, 2.1vw, 28px); }
+  #discover .featured-tool .card-desc { font-size: 16px; line-height: 1.7; }
+}
+@media (max-width: 700px) {
+  #discover .portfolio-grid { grid-template-columns: minmax(0, 1fr); }
+  #discover .featured-tool .card-body { padding: 24px; }
+  #discover .featured-tool .card-title { font-size: 26px; }
+}
