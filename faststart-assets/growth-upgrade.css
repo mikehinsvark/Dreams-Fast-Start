@@ -1,0 +1,12 @@
+/* Preserve the full Growth artwork; keep its caption out of the image. */
+#tab-100000 .gp-gallery-section{padding:26px 32px;background:transparent;border-bottom:0}
+#tab-100000 .gp-cover-hero{display:flex;flex-direction:column;background:#061427;border:1px solid #3c667f;border-radius:17px;overflow:hidden;max-width:1500px;margin:0 auto 24px}
+#tab-100000 .gp-cover-hero>img{display:block;order:2;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:center;opacity:1;transform:none;background:#030e1b}
+#tab-100000 .gp-cover-hero:hover>img{transform:none;opacity:1}
+#tab-100000 .gp-cover-overlay{position:relative;inset:auto;order:1;padding:25px 30px;align-items:center;gap:16px;border-bottom:1px solid #3c667f;background:radial-gradient(ellipse at 90% 20%,#20768b44,transparent 60%),linear-gradient(115deg,#071b31,#123754)!important}
+#tab-100000 .gp-cover-label{font-size:36px;line-height:1.1;color:#f4f8ff!important}
+#tab-100000 .gp-cover-label span{color:#8bdedb!important;font:600 9px/1.8 Inter,sans-serif;letter-spacing:1.5px;margin-bottom:9px}
+#tab-100000 .gp-cover-expand,html[data-theme="light"] #tab-100000 .gp-cover-expand{min-height:42px;border:1px solid #bfa258;background:#e9bf5b17;color:#ffe4a0;white-space:normal}
+#tab-100000 .gp-thumbs-grid{padding:0;gap:14px}
+#tab-100000 .gp-thumbs-header{padding:10px 0 20px}
+@media(max-width:768px){#tab-100000 .gp-gallery-section{padding:18px 16px}#tab-100000 .gp-cover-overlay{padding:22px 20px}#tab-100000 .gp-cover-label{font-size:29px}#tab-100000 .gp-cover-label span{font-size:8px;letter-spacing:.9px}#tab-100000 .gp-cover-expand{font-size:9px;padding:10px 12px}#tab-100000 .gp-thumbs-header{gap:14px;align-items:flex-start}#tab-100000 .gp-thumbs-count{font-size:9px}#tab-100000 .gp-thumbs-title{font-size:10px}}
