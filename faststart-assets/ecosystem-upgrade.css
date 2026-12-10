@@ -210,6 +210,8 @@ html[data-theme="light"] .ecosystem-footer :is(a, button):focus-visible {
 .ecosystem-footer .eco-intro h2,.ecosystem-footer .eco-contact h3{color:inherit}
 .ecosystem-footer .eco-brands{grid-template-columns:1.3fr 1fr 1fr;max-width:1250px;gap:32px}
 .ecosystem-footer .eco-brands .eco-dbr{max-height:160px}
+.ecosystem-footer .eco-brands .eco-tax{max-height:150px;object-fit:contain}
+@media(max-width:680px){.ecosystem-footer .eco-brands .eco-tax{max-height:90px}}
 .ecosystem-footer .eco-brands>a:first-child{width:100%}
 .ecosystem-footer .eco-destination{overflow:hidden}
 .ecosystem-footer .eco-destination::after{display:none}
