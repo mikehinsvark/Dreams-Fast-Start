@@ -1,0 +1,157 @@
+/* Product collection */
+.content{width:min(89%,1560px);margin:auto}
+.content h2{font-size:clamp(28px,2.6vw,44px);letter-spacing:-.035em;line-height:1.12;font-weight:650;text-wrap:balance}
+.content h2+p{font-size:clamp(16px,1.12vw,19px);margin-top:.44em;color:var(--body);text-wrap:pretty}
+.content .eyebrow,.agent-personalize-eyebrow{letter-spacing:.16em;font-size:12px;margin-bottom:10px}
+.collection-intro,.next-step,.agent-personalize-inner,.section-heading,.search,.agent-form-row,.cloudwrx-share-row,.card-link,.insurance-setup-button,.eco-training{display:flex;align-items:center}
+.collection-intro,.next-step,.agent-personalize-inner{gap:30px;justify-content:space-between}
+.collection-intro{margin:clamp(50px,5vw,85px) 0 32px}
+.collection-intro h2{font-size:clamp(36px,3.5vw,62px)}
+.start-here{display:inline-block;color:var(--aqua);font-weight:600}
+.start-here:hover,.agent-clear-btn:hover{text-decoration:underline}
+.search-tools{width:min(40%,480px);flex:none}
+.search,.agent-id-input,.cloudwrx-share input{width:100%;min-width:0;gap:.75em;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:.85em 1.1em;box-shadow:0 3px 8px #062b5f06}
+.search{border-radius:36px;font-size:17px;background:var(--panel);padding:.93em 1.4em;border-color:color-mix(in srgb,var(--aqua) 44%,transparent)}
+.search:focus-within{border-color:var(--aqua);box-shadow:0 0 0 4px var(--halo)}
+.search .symbol{color:var(--aqua)}
+.search input{width:100%;min-width:0;border:0;outline:none;background:none;padding:0}
+input::placeholder{color:var(--muted);opacity:1}
+#search-status{font-size:14px;color:var(--body);margin:8px 0 0 1.5em}
+.agent-personalize,#empty,.next-step{padding:clamp(24px,2.5vw,44px);background:radial-gradient(ellipse at 24% 0,#00efd20a,transparent 69%),linear-gradient(118deg,var(--surface),var(--panel));box-shadow:var(--shadow);border:1px solid var(--line);border-radius:22px}
+.agent-personalize{border-top:3px solid var(--accent,var(--aqua))}
+.agent-personalize-inner>div{flex:1}
+.agent-personalize-inner form{width:42%;min-width:0}
+.agent-personalize h2{font-size:clamp(24px,2vw,34px)}
+.agent-personalize h2+p{max-width:56ch}
+.agent-form-row,.cloudwrx-share-row{gap:10px;align-items:stretch}
+.agent-id-input{font-weight:500;letter-spacing:.04em;padding:.65em .92em}
+.agent-save-btn,.cloudwrx-share button{padding:.6em 1.5em;flex:none;border-radius:11px;background:var(--aqua);font-weight:600;color:var(--page)}
+.agent-save-btn:hover,.cloudwrx-share button:hover{box-shadow:0 0 0 3px var(--halo)}
+.agent-help,.agent-status,.agent-clear-btn,.cloudwrx-share label{margin-top:8px;font-size:14px;color:var(--muted)}
+.agent-status{color:var(--aqua);font-weight:500}
+.agent-status.is-error{color:#ff8e94}
+[data-theme="light"] .is-error{color:#bc1535}
+.agent-clear-btn{border-bottom:1px dashed var(--line);margin-top:3px}
+#discover{--neon:#ffcf74;--day:#925601;--pastel:#ffdf9e}
+.product-section{--accent:var(--neon);--wash:color-mix(in srgb,var(--neon) 8%,var(--surface));--border:color-mix(in srgb,var(--accent) 28%,var(--surface));margin-top:clamp(58px,5.7vw,100px)}
+[data-theme="light"] .product-section{--accent:var(--day);--wash:color-mix(in srgb,var(--pastel) 45%,white)}
+.section-heading{margin-bottom:26px;gap:clamp(18px,1.6vw,30px)}
+.section-heading .eyebrow,.card-body .eyebrow,.product-section .agent-personalize-eyebrow{color:var(--accent)}
+.section-heading .eyebrow{margin-bottom:5px}
+.section-number{font-size:clamp(24px,2vw,34px);line-height:1;letter-spacing:-.04em;font-weight:600;display:grid;place-items:center;flex:none;width:2.42em;aspect-ratio:1;color:var(--accent);background:linear-gradient(145deg,var(--wash),var(--surface));border:1px solid var(--border);border-radius:25%;box-shadow:inset 0 2px 1px var(--border),var(--shadow)}
+.section-count{margin-left:auto;white-space:nowrap;font-size:14px;font-weight:500;padding:7px 16px;border-radius:30px;color:var(--accent);background:var(--wash);border:1px solid var(--border)}
+.portfolio-grid{display:grid;gap:clamp(18px,1.52vw,28px);grid-template-columns:repeat(4,minmax(0,1fr))}
+:is(#discover,#benefits,#protection,#capital,#cloudwrx) .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{isolation:isolate;min-width:0;position:relative;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:22px;background:linear-gradient(150deg,var(--surface) 20%,var(--wash));overflow:hidden;box-shadow:var(--shadow);transition:transform .24s,border-color .24s,box-shadow .24s}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 13px 36px color-mix(in srgb,var(--accent) 13%,transparent)}
+.card-img-wrap{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;position:relative;background:#021122;overflow:hidden;flex:none}
+.card-img-wrap img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.card-img-wrap:focus-visible{outline-offset:-4px}
+.card-meta{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.card-num{padding:3px 8px;line-height:1.2;background:var(--wash);border:1px solid var(--border);border-radius:8px}
+.card-meta:has(+.eyebrow){margin-bottom:8px}
+.card-body{padding:clamp(20px,1.65vw,32px);display:flex;flex-direction:column;align-items:flex-start;flex:auto;min-width:0}
+.card-title{font-size:clamp(21px,1.42vw,26px);line-height:1.18;letter-spacing:-.026em;font-weight:650;text-wrap:pretty;margin:0 0 .62em}
+.card-desc{line-height:1.55;color:var(--body);font-size:clamp(15px,1.02vw,18px);margin:0 0 1.55em;text-wrap:pretty}
+.tool-note{font-size:14px;line-height:1.45;color:var(--muted);margin-bottom:1.4em}
+.card-link{color:var(--accent);border-top:1px solid var(--border);padding-top:1em;margin-top:auto;width:100%;gap:.8em;justify-content:space-between;font-size:clamp(15px,1.04vw,18px);font-weight:600;line-height:1.35}
+.card-link>svg,.insurance-setup-button svg{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+.card-link:not(:has(svg)):after{content:"↗";font-size:1.15em}
+.card-link:hover{color:var(--ink)}
+/* Let visitors click a poster without adding a duplicate referral link or tab stop. */
+.card:has(>div.card-img-wrap) .card-link:before{content:"";position:absolute;inset:0}
+.card:has(>div.card-img-wrap) .card-body>:not(.card-link){position:relative;z-index:1}
+:is(#discover,#benefits,#protection,#capital) .card-img-wrap{aspect-ratio:4/5}
+@media(min-width:1150px){
+  :is(#discover,#benefits,#protection,#capital) .card{display:grid;grid-template-columns:42% 1fr}
+  :is(#discover,#benefits,#protection,#capital) .card-img-wrap{aspect-ratio:auto;min-height:min(23vw,398px)}
+  :is(#discover,#benefits,#protection,#capital) .card-body{align-self:stretch;justify-content:center}
+  :is(#discover,#benefits,#protection,#capital) .card-link{margin-top:0}
+}
+.insurance-setup-row{margin-top:25px;text-align:center}
+.insurance-setup-button{gap:12px;display:inline-flex;color:var(--accent);padding:12px 24px;font-weight:600;border:1px solid var(--border);border-radius:15px;background:var(--wash);justify-content:center}
+.insurance-setup-button:hover{border-color:var(--accent)}
+#income-lifestyle .portfolio-grid{grid-template-columns:1fr}
+.income-lifestyle-card{display:grid;grid-template-columns:1fr 1fr}
+.income-lifestyle-card .card-body{align-self:center;padding:clamp(24px,3vw,52px)}
+.income-lifestyle-card .card-title,#cloudwrx .card-title{font-size:clamp(24px,1.86vw,32px)}
+.income-lifestyle-card .card-img-wrap{aspect-ratio:auto;min-height:min(30vw,540px)}
+.income-lifestyle-card img,#cloudwrx img{object-fit:cover}
+.income-art-caption,.cloudwrx-art-caption{position:absolute;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;inset:0;padding:7%;gap:.55em;text-shadow:0 2px 8px #00122b88;background:linear-gradient(transparent 15%,#011633cf 95%);color:#fff}
+.income-art-caption strong,.cloudwrx-art-caption strong{line-height:1.04;letter-spacing:-.025em;font-size:clamp(26px,2.54vw,44px)}
+.income-art-caption em{color:#ffe498}
+.income-art-caption small,.income-art-caption>span,.cloudwrx-art-caption small{font-size:clamp(10px,.8vw,14px);letter-spacing:.17em;font-weight:600}
+.income-features{margin:0 0 1.6em;list-style:none;padding:0;color:var(--body)}
+.income-features li{margin-bottom:.35em}
+.income-features li:before{content:"✓";color:var(--accent);margin-right:.6em}
+#cloudwrx .agent-personalize{margin-bottom:24px}
+.cloudwrx-share{width:100%;border-top:1px solid var(--border);margin-top:20px;padding-top:14px}
+.cloudwrx-share label{color:var(--ink);font-size:15px;font-weight:500}
+.cloudwrx-share-row{margin:9px 0 0}
+.cloudwrx-share input{padding:.62em .82em;font-size:15px;color:var(--body)}
+.cloudwrx-share button{padding:.55em 1.12em;font-size:15px}
+#empty{text-align:center;margin:36px auto}
+#empty button{margin:20px auto 0}
+.next-step{margin-top:clamp(50px,5vw,84px);padding:clamp(28px,4vw,68px);background:radial-gradient(ellipse at 82% 170%,var(--halo),transparent 66%),linear-gradient(130deg,var(--surface),var(--panel))}
+.next-step h2{font-size:clamp(31px,3vw,52px)}
+.next-step a{flex:none}
+.eco-icon svg{width:100%;height:100%}
+.eco-training{justify-content:flex-start;gap:12px 24px;flex-wrap:wrap;font-size:14px;padding:1.3em 0;color:var(--body);border-top:1px solid var(--line)}
+.eco-training span{letter-spacing:.12em;color:var(--aqua);font-size:11px;font-weight:600;margin-right:auto}
+.eco-training a:hover{color:var(--aqua)}
+.portfolio-scroll-nav:not(.in-catalog){visibility:hidden;opacity:0}
+.portfolio-scroll-nav{transition:opacity .25s;right:max(6px,env(safe-area-inset-right));border-color:var(--line);background:var(--glass);width:48px;box-shadow:var(--shadow)}
+.portfolio-scroll-nav button{color:var(--aqua)}
+.portfolio-scroll-nav .scroll-stop{height:25px}
+.portfolio-scroll-nav .scroll-stop:before{background:color-mix(in srgb,var(--aqua) 36%,transparent)}
+.portfolio-scroll-nav .scroll-stop[aria-current=step]:before{background:var(--aqua)}
+.portfolio-scroll-nav button:hover:not(:disabled){color:var(--ink)}
+@media(max-width:1149px){
+ .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .content{width:calc(100% - 124px)}
+ .agent-personalize-inner form{width:46%}
+ .agent-personalize-inner{gap:24px}
+ .agent-save-btn{padding-inline:1em}
+}
+@media(max-width:900px){
+ .collection-intro,.agent-personalize-inner,.next-step{flex-direction:column;gap:22px;align-items:flex-start}
+ .search-tools,.agent-personalize-inner form{width:100%}
+ .section-count{display:none}
+ .income-lifestyle-card{display:flex}
+ .income-lifestyle-card .card-img-wrap{aspect-ratio:1.68}
+}
+@media(max-width:800px){
+ .content{width:90%}
+ .portfolio-scroll-nav{width:40px;padding:2px;right:3px;opacity:.9}
+ .portfolio-scroll-nav button{width:36px;height:36px}
+ .portfolio-scroll-nav .scroll-stops{display:none}
+ .cloudwrx-share-row{flex-wrap:wrap}
+}
+@media(max-width:680px){
+ .content{width:min(90%,505px)}
+ .collection-intro{margin-top:40px}
+ .content .portfolio-grid{grid-template-columns:minmax(0,1fr)!important}
+ .section-number{font-size:20px}
+ .section-heading{gap:12px;align-items:flex-start;margin-bottom:20px}
+ .section-heading h2{font-size:25px}
+ .section-heading h2+p{font-size:15px}
+ .section-heading .eyebrow,.agent-personalize-eyebrow{font-size:10px}
+ .agent-personalize,.card-body,.income-lifestyle-card .card-body{padding:21px}
+ .agent-personalize h2{font-size:23px}
+ .agent-help,.agent-status{font-size:13px}
+ .agent-save-btn,.cloudwrx-share button{font-size:14px}
+ .agent-id-input,.cloudwrx-share input{padding-inline:.69em}
+ .card-desc{font-size:16px}
+ .card-img-wrap{width:100%}
+ .cloudwrx-share-row{flex-wrap:nowrap}
+ .next-step{padding:24px}
+ .next-step a{width:100%;padding-inline:12px}
+ .eco-training{gap:12px 18px;font-size:13px}
+ .eco-training span{width:100%}
+ .search{font-size:16px;padding:.83em 1.05em}
+}
+@media(max-width:370px){
+ .agent-form-row,.cloudwrx-share-row{flex-direction:column}
+ .section-number{width:2em;font-size:18px}
+}
+
