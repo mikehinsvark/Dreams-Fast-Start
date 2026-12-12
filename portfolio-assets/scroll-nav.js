@@ -62,9 +62,10 @@
     const cards = Array.from(grid.querySelectorAll('.resource'));
     const groupSize = Math.max(1, Math.ceil(cards.length / 6));
     const collection = document.getElementById('resources');
+    const header = document.querySelector('.header')?.offsetHeight || 0;
     if (!cards.length && collection) {
       candidates.push({
-        top: collection.getBoundingClientRect().top + window.scrollY - 24,
+        top: collection.getBoundingClientRect().top + window.scrollY - header,
         label: 'Go to the resource search and filters',
       });
     }
@@ -73,7 +74,7 @@
       const title = cards[index].querySelector('h3')?.textContent || 'Resources';
       const reference = index === 0 && collection ? collection : cards[index];
       candidates.push({
-        top: reference.getBoundingClientRect().top + window.scrollY - 24,
+        top: reference.getBoundingClientRect().top + window.scrollY - header - (index ? 16 : 0),
         label: `Go to resources ${index + 1}–${end}: ${title}`,
       });
     }
