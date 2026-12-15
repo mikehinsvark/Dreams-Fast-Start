@@ -53,9 +53,29 @@ input::placeholder{color:var(--muted);opacity:1}
 .card-img-wrap{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;position:relative;background:#021122;overflow:hidden;flex:none}
 .card-img-wrap img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
 .card-img-wrap:focus-visible{outline-offset:-4px}
-.card-meta{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;font-weight:600;margin-bottom:12px}
-.card-num{padding:3px 8px;line-height:1.2;background:var(--wash);border:1px solid var(--border);border-radius:8px}
+.card-meta{display:flex;align-items:center;width:100%;container-type:inline-size;flex-wrap:wrap;gap:7px;font-size:12px;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.card-num{margin-block:7px;padding:3px 8px;line-height:1.2;background:var(--wash);border:1px solid var(--border);border-radius:8px}
 .card-meta:has(+.eyebrow){margin-bottom:8px}
+.card-meta .card-badge{flex:1 1 0}
+@container (max-width:270px){
+ .card-meta .card-badge{order:1;flex-basis:100%}
+}
+.copy-link{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ flex:none;min-width:8em;min-height:36px;margin-left:auto;padding:6px 10px;
+ border:1px solid var(--border);border-radius:9px;background:var(--surface);
+ color:var(--ink);font-size:14px;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;
+ box-shadow:0 2px 6px #0019420a;transition:border-color .18s,box-shadow .18s,background-color .18s
+}
+.card-meta .copy-link svg{color:var(--accent)}
+.copy-link:not(.is-copied) svg>path,.copy-link.is-copied svg>g{display:none}
+.card-meta .copy-link:is(:hover,:focus-visible){border-color:var(--accent);box-shadow:0 0 14px color-mix(in srgb,var(--accent) 25%,transparent)}
+.card .copy-link.is-copied{background:var(--aqua);border-color:var(--aqua);color:var(--page)}
+.copy-link.is-copied svg{color:inherit}
+#copy-manually{width:min(90%,450px);padding:24px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+#copy-manually::backdrop{background:#001024aa}
+#copy-manually p{color:var(--body);margin-top:6px}
+#copy-manually input{display:block;width:100%;padding:10px;margin:18px 0;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px}
 .card-body{padding:clamp(20px,1.65vw,32px);display:flex;flex-direction:column;align-items:flex-start;flex:auto;min-width:0}
 .card-title{font-size:clamp(21px,1.42vw,26px);line-height:1.18;letter-spacing:-.026em;font-weight:650;text-wrap:pretty;margin:0 0 .62em}
 .card-desc{line-height:1.55;color:var(--body);font-size:clamp(15px,1.02vw,18px);margin:0 0 1.55em;text-wrap:pretty}
@@ -95,7 +115,7 @@ input::placeholder{color:var(--muted);opacity:1}
 .cloudwrx-share label{color:var(--ink);font-size:15px;font-weight:500}
 .cloudwrx-share-row{margin:9px 0 0}
 .cloudwrx-share input{padding:.62em .82em;font-size:15px;color:var(--body)}
-.cloudwrx-share button{padding:.55em 1.12em;font-size:15px}
+.cloudwrx-share button{min-width:8.6em;padding:.55em 1.12em;font-size:15px}
 #empty{text-align:center;margin:36px auto}
 #empty button{margin:20px auto 0}
 .next-step{margin-top:clamp(50px,5vw,84px);padding:clamp(28px,4vw,68px);background:radial-gradient(ellipse at 82% 170%,var(--halo),transparent 66%),linear-gradient(130deg,var(--surface),var(--panel))}

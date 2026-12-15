@@ -60,14 +60,4 @@
     syncUrl(null);
     report(`Saved CloudWRX code cleared. The two links use the default ${DEFAULT_CODE}.`);
   });
-  document.querySelectorAll('[data-cloudwrx-copy]').forEach(button => button.addEventListener('click', async () => {
-    const field = document.getElementById(button.dataset.cloudwrxCopy);
-    try {
-      await navigator.clipboard.writeText(field.value);
-      report(`${button.dataset.copyLabel} link copied. Ready to share.`);
-    } catch (_) {
-      field.focus(); field.select();
-      report('Your link is selected. Copy it using your browser or keyboard.');
-    }
-  }));
 })();

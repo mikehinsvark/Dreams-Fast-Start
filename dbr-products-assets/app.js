@@ -130,12 +130,13 @@
 (() => {
  const input=document.getElementById('product-search');
  const cards=[...document.querySelectorAll('.card')];
+ const searchText=cards.map(card=>card.textContent.toLowerCase());
  const sections=[...document.querySelectorAll('.product-section')];
  document.querySelector('.search-tools').hidden=false;
  function filter(){
   const words=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   let count=0;
-  cards.forEach(card=>{card.hidden=!words.every(word=>card.textContent.toLowerCase().includes(word));if(!card.hidden) count++;});
+  cards.forEach((card,i)=>{card.hidden=!words.every(word=>searchText[i].includes(word));if(!card.hidden) count++;});
   sections.forEach(section=>{const n=section.querySelectorAll('.card:not([hidden])').length;section.hidden=n===0;section.querySelector('.section-count').textContent=n+' resource'+(n===1?'':'s');});
   document.getElementById('empty').hidden=count!==0;
   document.getElementById('search-status').textContent=words.length?`${count} of ${cards.length} resources found`:`${cards.length} resources across ${sections.length} pathways`;
@@ -143,4 +144,56 @@
  input.addEventListener('input',filter);
  document.getElementById('clear-search').addEventListener('click',()=>{input.value='';filter();input.focus();});
  document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{input.value='';filter();}));
+})();
+
+// One button per replicated product, even when the poster is a second link.
+(() => {
+  const status = document.getElementById('copy-status');
+  const dialog = document.getElementById('copy-manually');
+  const field = dialog.querySelector('input');
+  document.querySelectorAll('.card-link[data-referral-original], .card-link[data-cloudwrx-link]').forEach(link => {
+    const card = link.closest('.card');
+    const title = card.querySelector('.card-title').textContent.trim();
+    let button = card.querySelector('[data-cloudwrx-copy]');
+    if (!button) {
+      button = document.createElement('button');
+      button.type = 'button';
+      card.querySelector('.card-meta').append(button);
+    }
+    button.classList.add('copy-link');
+    button.setAttribute('aria-label', 'Copy Link for ' + title);
+    button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" class="symbol">
+      <g><rect x="8" y="3" width="8" height="4" rx="1.5"/>
+      <path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M8 12h8M8 16h6"/></g>
+      <path d="m4 12 5 5L20 6"/></svg><span>Copy Link</span>`;
+    const label = button.querySelector('span');
+    let reset;
+    button.addEventListener('click', async () => {
+      // Use the current destination, including any saved, shared or cleared code.
+      const url = link.href;
+      clearTimeout(reset);
+      button.classList.remove('is-copied');
+      label.textContent = 'Copy Link';
+      status.textContent = '';
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch {
+        if (!dialog.showModal) {
+          window.prompt('Copy this link', url);
+          return;
+        }
+        field.value = url;
+        dialog.showModal();
+        field.select();
+        return;
+      }
+      button.classList.add('is-copied');
+      label.textContent = 'Copied!';
+      status.textContent = title + ' link copied.';
+      reset = setTimeout(() => {
+        label.textContent = 'Copy Link';
+        button.classList.remove('is-copied');
+      }, 2000);
+    });
+  });
 })();
