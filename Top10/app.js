@@ -8,19 +8,17 @@
   // Capture currentScript now: it is null inside later event callbacks.
   const siteRoot = new URL("./", document.currentScript.src);
   const STORAGE_KEY = "dbr-products-agent-id";
-  const REFERRAL_RESOURCE_IDS = [1, 2, 11, 13, 14, 17, 18];
-  const ORIGINAL_HERO_IDS = [1, 2, 3, 4, 5, 6, 7, 8];
   const ORIGINAL_FEATURED_IDS = [10, 1, 6, 3, 4, 5];
   const HISTORY_KEY = "dreamsHub";
   const ROTATION_MS = 6000;
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const SECTIONS = [
     { id: "top", label: "Top" },
+    { id: "personalize-links", label: "Personalize your links" },
     { id: "category-launchpad", label: "Categories" },
     { id: "featured", label: "Featured resources" },
     { id: "resources", label: "Resource collection" },
     { id: "your-path", label: "Find your path" },
-    { id: "personalize-links", label: "Personalize your links" },
     { id: "hub-footer", label: "Footer" },
   ];
 
@@ -62,15 +60,15 @@
     const queryAllowed =
       (url.hostname === "renewalsforlife.info" && url.pathname === "/") ||
       (url.hostname === "showmethemoney.pro" && url.pathname === "/dreams/") ||
+      (url.hostname === "dreams.tax" && url.pathname === "/randd/") ||
+      (url.hostname === "trumark.health" && url.pathname === "/calculator/") ||
       (url.hostname === "dreamsfaststart.com" &&
         url.pathname === "/dbrproducts") ||
       (url.hostname === "dreamsscores.com" && url.pathname === "/") ||
       (url.hostname === "dreamsresources.com" && url.pathname === "/join/");
     if (queryAllowed) return "query";
-    if (
-      url.hostname === "renewalsforlifestyle.com" &&
-      (url.pathname === "/" || url.pathname === "/AA0000/")
-    )
+    // The site root is the Freedom Clock. Only the Income Builder uses an ID path.
+    if (url.hostname === "renewalsforlifestyle.com" && url.pathname === "/AA0000/")
       return "path";
     return null;
   }
@@ -198,6 +196,11 @@
     svg.setAttribute("stroke-linejoin", "round");
     svg.setAttribute("aria-hidden", "true");
     const paths = {
+      copy: [
+        "M10 3h4a2 2 0 0 1 2 2v2H8V5a2 2 0 0 1 2-2Z",
+        "M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M8 12h8M8 16h6",
+      ],
+      check: ["m4 12 5 5L20 6"],
       play: ["m9 5 12 7-12 7V5Z"],
       pause: ["M8 5v14", "M16 5v14"],
       menu: ["M4 6h16", "M4 12h16", "M4 18h16"],
@@ -227,7 +230,7 @@
   function thumbnail(resource) {
     const custom = resource.thumbnail || resource.image;
     return safeLinkUrl(
-      custom || "assets/thumbnails/resource-" + pad(resource.id) + ".webp",
+      custom || "assets/thumbnails/resource-" + pad(resource.id) + ".webp?v=20261215",
     );
   }
 
@@ -255,6 +258,7 @@
     }
     const resources = data.resources;
     const categories = data.categories;
+    const supportedCount = resources.filter(resource => referralKind(resource.url)).length;
     const byId = new Map(
       resources.map(function (resource) {
         return [Number(resource.id), resource];
@@ -277,11 +281,8 @@
     const form = panel && panel.querySelector(".referral-form");
     const status = panel && panel.querySelector(".referral-status");
     const copyStatus = panel && panel.querySelector(".referral-copy-status");
-    const actions = panel
-      ? panel.querySelectorAll(".referral-actions button")
-      : [];
-    const clearButton = actions[0];
-    const hubCopyButton = actions[1];
+    const clearButton = panel && panel.querySelector(".referral-secondary:not(.hub-copy)");
+    const hubCopyButton = panel && panel.querySelector(".hub-copy");
     const originalLinks = new Map();
     const cards = new Map();
     let category = categoryById.has(document.body.dataset.category)
@@ -601,9 +602,7 @@
       const copy = card.querySelector(".resource-copy");
       if (!copy) return;
       let personalized = copy.querySelector(".resource-personalized-note");
-      const supported =
-        REFERRAL_RESOURCE_IDS.includes(Number(resource.id)) &&
-        referralKind(resource.url);
+      const supported = referralKind(resource.url);
       if (agentId && supported) {
         if (!personalized) {
           personalized = element(
@@ -618,7 +617,55 @@
       }
     }
 
-    function makeCard(resource) {
+    // Each direct copy follows the link that is live at the time of the click.
+    // The separate Share card action keeps a deep link back to the collection.
+    const manual = document.getElementById("manual-copy");
+    const copiedButtons = new Map();
+    function resetButton(button) {
+      clearTimeout(copiedButtons.get(button));
+      copiedButtons.delete(button);
+      button.classList.remove("is-copied");
+      button.replaceChildren(controlIcon("copy", 16), "Copy Link");
+    }
+    function directCopy(link, resource) {
+      const button = element("button", "copy-link");
+      button.type = "button";
+      button.setAttribute("aria-label", "Copy Link for " + resource.name);
+      resetButton(button);
+      button.addEventListener("click", async function () {
+        const url = link.href;
+        try {
+          await navigator.clipboard.writeText(url);
+        } catch (_) {
+          if (!manual || !manual.showModal) {
+            window.prompt("Copy this link", url);
+            return;
+          }
+          const field = manual.querySelector("input");
+          field.value = url;
+          manual.showModal();
+          field.select();
+          return;
+        }
+        clearTimeout(copiedButtons.get(button));
+        button.classList.add("is-copied");
+        button.replaceChildren(controlIcon("check", 16), "Copied!");
+        announce(resource.name + " link copied.");
+        copiedButtons.set(button, window.setTimeout(() => resetButton(button), 2000));
+      });
+      return button;
+    }
+
+    function setPreview(image, resource, containClass) {
+      image.src = thumbnail(resource);
+      image.alt = resource.name + " website preview";
+      const contain = Number(resource.id) === 10 || Boolean(resource.poster);
+      image.classList.toggle(containClass, contain);
+      if (contain) image.parentElement.style.setProperty("--poster", "url(" + JSON.stringify(image.src) + ")");
+      else image.parentElement.style.removeProperty("--poster");
+    }
+
+    function makeCard(resource, index) {
       const card = cardTemplate.cloneNode(true);
       const item = categoryById.get(resource.category);
       card.id = "resource-" + resource.slug;
@@ -637,12 +684,7 @@
       }
       const image = card.querySelector(".resource-thumbnail img");
       if (image) {
-        image.src = thumbnail(resource);
-        image.alt = resource.name + " website preview";
-        image.classList.toggle(
-          "resource-thumbnail--contain",
-          Number(resource.id) === 10,
-        );
+        setPreview(image, resource, "resource-thumbnail--contain");
         image.loading = "lazy";
         image.decoding = "async";
         image.width = 960;
@@ -651,7 +693,7 @@
       setText(
         card,
         ".resource-number",
-        pad(resource.id) + " / " + resources.length,
+        pad(index + 1) + " / " + resources.length,
       );
       setText(card, ".category-label", item ? item.name : resource.category);
       setText(card, ".resource-copy h3", resource.name);
@@ -674,14 +716,18 @@
       updateCardReferral(card, resource);
       const share = card.querySelector(".resource-share");
       if (share) {
+        const actions = element("div", "resource-actions");
+        share.replaceWith(actions);
+        if (main && referralKind(resource.url)) actions.appendChild(directCopy(main, resource));
+        actions.appendChild(share);
         share.type = "button";
         share.setAttribute("aria-label", "Copy deep link to " + resource.name);
-        share.title = "Copy resource link";
-        setText(share, "span", "Share");
+        share.title = "Copy a link to this card in the hub";
+        setText(share, "span", "Share card");
         share.addEventListener("click", function () {
           const url = hubShareUrl(resource);
           copyText(url, "Copy this resource link:").then(function (copied) {
-            setText(share, "span", copied ? "Copied" : "Share");
+            setText(share, "span", copied ? "Copied" : "Share card");
             announce(
               copied
                 ? "Resource link copied for " + resource.name + "."
@@ -690,7 +736,7 @@
             );
             if (!copied) showCopyFallback(card, url, "Resource link");
             window.setTimeout(function () {
-              setText(share, "span", "Share");
+              setText(share, "span", "Share card");
             }, 2000);
           });
         });
@@ -700,13 +746,13 @@
 
     if (cardTemplate && grid) {
       // One clone per data record; never substitute unrelated resources.
-      resources.forEach(function (resource) {
-        cards.set(Number(resource.id), makeCard(resource));
+      resources.forEach(function (resource, index) {
+        cards.set(Number(resource.id), makeCard(resource, index));
       });
     }
 
     function matchesFilters(resource) {
-      if (category !== "all" && resource.category !== category) return false;
+      if (category !== "all" && resource.category !== category && resource.relatedCategory !== category) return false;
       const needle = query.trim().toLowerCase();
       if (!needle) return true;
       const item = categoryById.get(resource.category);
@@ -831,15 +877,16 @@
       scrollToId(hash || "resources");
     }
 
-    // Original eight launchpad placements map to resource IDs, not categories.
+    // Launchpad positions and collection numbers follow the same resource order.
     document
       .querySelectorAll(".hero-launchpad__card")
-      .forEach(function (link, index) {
-        const id = Number(link.dataset.resourceId || ORIGINAL_HERO_IDS[index]);
+      .forEach(function (card, index) {
+        const link = card.querySelector(".hero-launchpad__link");
+        const id = Number(card.dataset.resourceId);
         const resource = byId.get(id);
         if (!resource) return;
         const item = categoryById.get(resource.category);
-        link.dataset.resourceId = String(id);
+        if (referralKind(resource.url)) card.appendChild(directCopy(link, resource));
         link.setAttribute(
           "aria-label",
           "Open " + resource.name + " in a new tab",
@@ -868,7 +915,14 @@
     setIconLabel(heroExplore, "Explore all " + resources.length + " resources");
     document.querySelectorAll(".path-card").forEach(function (link, index) {
       const resource = byId.get([6, 1, 8][index]);
-      if (resource) rememberLink(link, resource.url);
+      if (!resource) return;
+      rememberLink(link, resource.url);
+      if (referralKind(resource.url)) {
+        const card = element("div", "path-card path-card--shareable");
+        link.classList.remove("path-card");
+        link.replaceWith(card);
+        card.append(link, directCopy(link, resource));
+      }
     });
 
     function copyText(url, promptLabel) {
@@ -915,6 +969,8 @@
     }
 
     function clearCopyFeedback() {
+      copiedButtons.forEach((timer, button) => resetButton(button));
+      if (manual && manual.open) manual.close();
       if (copyStatus) copyStatus.textContent = "";
       document
         .querySelectorAll(".referral-copy-fallback")
@@ -951,42 +1007,17 @@
     }
 
     function renderReferral(resetInput) {
-      if (input && resetInput) input.value = agentId || "AA0233";
+      if (input && resetInput) input.value = agentId || "";
       if (hubCopyButton) hubCopyButton.disabled = !agentId;
       if (!status) return;
-      const personalizedCount = agentId
-        ? resources.filter(function (resource) {
-            return (
-              REFERRAL_RESOURCE_IDS.includes(Number(resource.id)) &&
-              referralKind(resource.url)
-            );
-          }).length
-        : 0;
-      const count = REFERRAL_RESOURCE_IDS.length;
       const active = agentId
-        ? (source === "saved"
-            ? "Saved ID"
-            : source === "shared"
-              ? "Shared ID"
-              : "ID") +
-          " " +
-          agentId +
-          " active. " +
-          personalizedCount +
-          " of " +
-          count +
-          " supported resources personalized."
-        : "Original links unchanged. 0 of " +
-          count +
-          " supported resources personalized.";
+        ? agentId + " is active on " + supportedCount + " resources."
+        : "Save your ID to personalize " + supportedCount + " resources.";
       const persistence =
-        source === "shared"
-          ? "Opened from a shared link. Select Save ID to remember this ID on this device."
-          : source === "session"
-            ? "Device storage is unavailable. Your ID applies for this session only."
-            : source === "saved"
-              ? "Remembered on this device using the same ID as DBR Products."
-              : "The example ID is not applied until you select Save ID.";
+        source === "shared" ? "From a shared link. Save ID to keep it here." :
+        source === "session" ? "Active for this visit only." :
+        source === "saved" ? "Saved on this device for Top10 and DBR Products." :
+        "Using the original links until you save.";
       status.classList.toggle("referral-status--active", Boolean(agentId));
       status.replaceChildren(
         element("p", "", active),
@@ -1159,12 +1190,7 @@
         }
         const image = carousel.querySelector(".featured-image");
         if (image) {
-          image.src = thumbnail(resource);
-          image.alt = resource.name + " website preview";
-          image.classList.toggle(
-            "featured-image--contain",
-            Number(resource.id) === 10,
-          );
+          setPreview(image, resource, "featured-image--contain");
         }
         setText(
           carousel,
@@ -1181,6 +1207,9 @@
             "Explore resource: " + resource.name + " (opens in a new tab)",
           );
           rememberLink(link, resource.url);
+          const oldCopy = carousel.querySelector(".copy-link");
+          if (oldCopy) oldCopy.remove();
+          if (referralKind(resource.url)) link.after(directCopy(link, resource));
         }
         const counter = carousel.querySelector(".featured-counter");
         if (counter)

@@ -52,7 +52,7 @@
       rel="stylesheet"
     />
 
-    <link href="../../appearance.css?v=20261208-2" rel="stylesheet" />
+    <link href="../../appearance.css?v=20261215-12" rel="stylesheet" />
     <link
       href="https://dreamsfaststart.com/Top10/resources/business/"
       rel="canonical"
@@ -100,7 +100,65 @@
                 <path d="M7 17 17 7"></path></svg
             ></a>
           </nav>
-<button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+        <nav aria-label="Page section navigation" class="scroll-rail">
+          <button
+            aria-label="At top of page"
+            class="scroll-rail__arrow"
+            disabled=""
+            title="At top of page"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-arrow-up"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+              width="18"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path>
+            </svg>
+          </button>
+          <div class="scroll-rail__dots">
+            <button aria-current="location" aria-label="Go to Top" class="scroll-rail__section" title="Top" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Personalize your links" class="scroll-rail__section" title="Personalize your links" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Categories" class="scroll-rail__section" title="Categories" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Featured resources" class="scroll-rail__section" title="Featured resources" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Resource collection" class="scroll-rail__section" title="Resource collection" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Find your path" class="scroll-rail__section" title="Find your path" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+            <button aria-label="Go to Footer" class="scroll-rail__section" title="Footer" type="button"><span aria-hidden="true" class="scroll-rail__dot"></span></button>
+          </div>
+          <button
+            aria-label="Next section: Personalize your links"
+            class="scroll-rail__arrow"
+            title="Next section: Personalize your links"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-arrow-down"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+              width="18"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M12 5v14"></path>
+              <path d="m19 12-7 7-7-7"></path>
+            </svg>
+          </button>
+        </nav>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
   <svg class="theme-moon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.8 13.3A9 9 0 0 1 10.7 3.2 9 9 0 1 0 20.8 13.3Z"/></svg>
   <svg class="theme-sun" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
   <span>Dark mode</span>
@@ -148,355 +206,175 @@
                 >
               </h1>
             </header>
+            <section class="referral-section" id="personalize-links" aria-labelledby="personalize-links-heading">
+              <div class="referral-panel">
+                <div class="referral-intro">
+                  <h2 id="personalize-links-heading"><svg class="" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg>Personalize your links</h2>
+                  <div class="referral-status" aria-atomic="true" aria-live="polite" role="status">
+                    <p>Save your ID to personalize your links.</p>
+                  </div>
+                </div>
+                <div class="referral-controls">
+                  <form class="referral-form" novalidate>
+                    <label class="sr-only" for="agent-code">Dreams agent ID</label>
+                    <div class="referral-input-row">
+                      <input class="referral-input" name="dreams-agent-id" id="agent-code" type="text" placeholder="Agent ID · AA0233" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="agent-code-help" aria-invalid="false">
+                      <button class="referral-save" type="submit">Save ID</button>
+                    </div>
+                    <p class="referral-help" id="agent-code-help">Enter AA and four digits, or just the four digits.</p>
+                  </form>
+                  <div class="referral-actions">
+                    <button class="referral-secondary hub-copy" type="button" disabled><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4a2 2 0 0 1 2 2v2H8V5a2 2 0 0 1 2-2ZM8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M8 12h8M8 16h6"/></svg>Copy personalized hub link</button>
+                    <button class="referral-secondary" type="button">Clear saved ID</button>
+                  </div>
+                  <div class="referral-copy-status" aria-atomic="true" aria-live="polite" role="status"></div>
+                </div>
+              </div>
+            </section>
             <fieldset class="hero-launchpad__frame">
               <legend class="hero-launchpad__legend">
                 YOUR DREAMS LAUNCHPAD
               </legend>
               <div class="hero-launchpad__grid">
-                <a
-                  aria-label="Open Renewals for Life in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="1"
-                  href="https://renewalsforlife.info/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="eager"
-                      src="../../assets/thumbnails/resource-01.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >01</span
-                    ><span class="hero-launchpad__category"
-                      >Renewals</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >Renewals for Life</span
-                    ><span class="hero-launchpad__tagline"
-                      >Explore renewal income</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open Show Me The Money in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="2"
-                  href="https://showmethemoney.pro/dreams/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="eager"
-                      src="../../assets/thumbnails/resource-02.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >02</span
-                    ><span class="hero-launchpad__category"
-                      >Business</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >Show Me The Money</span
-                    ><span class="hero-launchpad__tagline"
-                      >Find the opportunities inside</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open Dreams Business Resources in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="3"
-                  href="https://dreams.tax/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="eager"
-                      src="../../assets/thumbnails/resource-03.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >03</span
-                    ><span class="hero-launchpad__category"
-                      >Business</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >Dreams Business Resources</span
-                    ><span class="hero-launchpad__tagline"
-                      >Connect to business solutions</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open TruMark Health in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="4"
-                  href="https://trumark.health"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="eager"
-                      src="../../assets/thumbnails/resource-04.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >04</span
-                    ><span class="hero-launchpad__category"
-                      >Health &amp; benefits</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >TruMark Health</span
-                    ><span class="hero-launchpad__tagline"
-                      >Explore Connected Care</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open Gold Mine Genie in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="5"
-                  href="https://aigeniedatabase.com/gold"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-05.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >05</span
-                    ><span class="hero-launchpad__category"
-                      >AI &amp; productivity</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >Gold Mine Genie</span
-                    ><span class="hero-launchpad__tagline"
-                      >Rediscover your warm network</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open DBR Fast Start in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="6"
-                  href="https://dreamsfaststart.com/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-06.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >06</span
-                    ><span class="hero-launchpad__category"
-                      >Training</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >DBR Fast Start</span
-                    ><span class="hero-launchpad__tagline"
-                      >Build a strong foundation</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open 21-Day Fast Start in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="7"
-                  href="https://dreamsfaststart.com/21days"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-07.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >07</span
-                    ><span class="hero-launchpad__category"
-                      >Training</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >21-Day Fast Start</span
-                    ><span class="hero-launchpad__tagline"
-                      >Make your next 21 days count</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span></a
-                ><a
-                  aria-label="Open AI Leverage Lab in a new tab"
-                  class="hero-launchpad__card"
-                  data-resource-id="8"
-                  href="https://aileveragelab.pro/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><span class="hero-launchpad__preview"
-                    ><img
-                      alt=""
-                      decoding="async"
-                      height="360"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-08.webp"
-                      width="640"
-                    /><span aria-hidden="true" class="hero-launchpad__index"
-                      >08</span
-                    ><span class="hero-launchpad__category"
-                      >AI &amp; productivity</span
-                    ></span
-                  ><span class="hero-launchpad__card-copy"
-                    ><span class="hero-launchpad__resource-name"
-                      >AI Leverage Lab</span
-                    ><span class="hero-launchpad__tagline"
-                      >Build your AI advantage</span
-                    ><span class="hero-launchpad__open"
-                      >Open
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-up-right"
-                        fill="none"
-                        height="14"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="14"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path d="M7 7h10v10"></path>
-                        <path d="M7 17 17 7"></path></svg></span></span
-                ></a>
+                <div class="hero-launchpad__card is-poster" data-resource-id="1">
+                  <a class="hero-launchpad__link" href="https://renewalsforlife.info/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open Renewals for Life in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-01.webp?v=20261215" decoding="async" loading="eager"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">01</span><span class="hero-launchpad__category">Renewals</span></span>
+                      <span class="hero-launchpad__resource-name">Renewals for Life</span>
+                      <span class="hero-launchpad__tagline">Explore renewal income</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card is-poster" data-resource-id="2">
+                  <a class="hero-launchpad__link" href="https://showmethemoney.pro/dreams/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open Show Me The Money in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-02.webp?v=20261215" decoding="async" loading="eager"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">02</span><span class="hero-launchpad__category">Business</span></span>
+                      <span class="hero-launchpad__resource-name">Show Me The Money</span>
+                      <span class="hero-launchpad__tagline">Find the opportunities inside</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card is-poster" data-resource-id="19">
+                  <a class="hero-launchpad__link" href="https://dreams.tax/randd/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open R&amp;D Credit Studio in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-19.webp?v=20261215" decoding="async" loading="eager"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">03</span><span class="hero-launchpad__category">Business</span></span>
+                      <span class="hero-launchpad__resource-name">R&amp;D Credit Studio</span>
+                      <span class="hero-launchpad__tagline">Explore the R&amp;D tax credit</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card is-poster" data-resource-id="20">
+                  <a class="hero-launchpad__link" href="https://trumark.health/calculator/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open TruMark Health Savings Calculator in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-20.webp?v=20261215" decoding="async" loading="eager"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">04</span><span class="hero-launchpad__category">Calculators</span></span>
+                      <span class="hero-launchpad__resource-name">TruMark Health Savings Calculator</span>
+                      <span class="hero-launchpad__tagline">Estimate employer and employee savings</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="11">
+                  <a class="hero-launchpad__link" href="https://dreamsfaststart.com/dbrproducts" target="_blank" rel="noopener noreferrer" aria-label="Open DBR Products Portfolio in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-11.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">05</span><span class="hero-launchpad__category">Business</span></span>
+                      <span class="hero-launchpad__resource-name">DBR Products Portfolio</span>
+                      <span class="hero-launchpad__tagline">More solutions. One DREAMS.</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="3">
+                  <a class="hero-launchpad__link" href="https://dreams.tax/" target="_blank" rel="noopener noreferrer" aria-label="Open Dreams.tax in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-03.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">06</span><span class="hero-launchpad__category">Business</span></span>
+                      <span class="hero-launchpad__resource-name">Dreams.tax</span>
+                      <span class="hero-launchpad__tagline">Connect to business solutions</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="4">
+                  <a class="hero-launchpad__link" href="https://trumark.health/" target="_blank" rel="noopener noreferrer" aria-label="Open TruMark Health in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-04.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">07</span><span class="hero-launchpad__category">Health &amp; benefits</span></span>
+                      <span class="hero-launchpad__resource-name">TruMark Health</span>
+                      <span class="hero-launchpad__tagline">Explore Connected Care</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="6">
+                  <a class="hero-launchpad__link" href="https://dreamsfaststart.com/" target="_blank" rel="noopener noreferrer" aria-label="Open DBR Fast Start in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-06.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">08</span><span class="hero-launchpad__category">Training</span></span>
+                      <span class="hero-launchpad__resource-name">DBR Fast Start</span>
+                      <span class="hero-launchpad__tagline">Build a strong foundation</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="5">
+                  <a class="hero-launchpad__link" href="https://aigeniedatabase.com/gold" target="_blank" rel="noopener noreferrer" aria-label="Open Gold Mine Genie in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-05.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">09</span><span class="hero-launchpad__category">AI &amp; productivity</span></span>
+                      <span class="hero-launchpad__resource-name">Gold Mine Genie</span>
+                      <span class="hero-launchpad__tagline">Rediscover your warm network</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="8">
+                  <a class="hero-launchpad__link" href="https://aileveragelab.pro/" target="_blank" rel="noopener noreferrer" aria-label="Open AI Leverage Lab in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-08.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">10</span><span class="hero-launchpad__category">AI &amp; productivity</span></span>
+                      <span class="hero-launchpad__resource-name">AI Leverage Lab</span>
+                      <span class="hero-launchpad__tagline">Build your AI advantage</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="9">
+                  <a class="hero-launchpad__link" href="https://myhumanos.pro/" target="_blank" rel="noopener noreferrer" aria-label="Open My Human OS in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-09.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">11</span><span class="hero-launchpad__category">AI &amp; productivity</span></span>
+                      <span class="hero-launchpad__resource-name">My Human OS</span>
+                      <span class="hero-launchpad__tagline">Stronger thinking. More leverage.</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
+                <div class="hero-launchpad__card" data-resource-id="13">
+                  <a class="hero-launchpad__link" href="https://renewalsforlifestyle.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Renewals for Lifestyle in a new tab">
+                    <span class="hero-launchpad__preview"><img alt="" src="../../assets/thumbnails/resource-13.webp?v=20261215" decoding="async" loading="lazy"></span>
+                    <span class="hero-launchpad__card-copy">
+                      <span class="hero-meta"><span class="hero-launchpad__index">12</span><span class="hero-launchpad__category">Renewals</span></span>
+                      <span class="hero-launchpad__resource-name">Renewals for Lifestyle</span>
+                      <span class="hero-launchpad__tagline">Design your dream life</span>
+                      <span class="hero-launchpad__open"><span>Open</span><svg class="" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></span>
+                    </span>
+                  </a>
+                </div>
               </div>
             </fieldset>
             <footer class="hero-launchpad__footer">
               <p>Choose a resource. Put it to work.</p>
               <a href="#resources"
                 >Explore all
-                <!-- -->18<!-- -->
+                20
                 resources<!-- -->
                 <svg
                   aria-hidden="true"
@@ -696,7 +574,7 @@
                       the portal.
                     </p>
                     <p class="featured-tagline">Open your agency workspace</p>
-                    <a
+                    <div class="featured-actions"><a
                       aria-label="Explore resource: Dreams Powered Agency (opens in a new tab)"
                       class="featured-link"
                       href="https://dreams.poweredagency.com/"
@@ -718,7 +596,7 @@
                       >
                         <path d="M7 7h10v10"></path>
                         <path d="M7 17 17 7"></path></svg
-                    ></a>
+                    ></a></div>
                   </div>
                 </div>
                 <footer class="featured-footer">
@@ -876,7 +754,7 @@
                 </h2>
               </div>
               <p>
-                18<!-- -->
+                20
                 destinations for building your business, sharpening your skills,
                 and creating more leverage. All in one place.
               </p>
@@ -892,7 +770,7 @@
                   data-category="all"
                   href="../../index.html#resources"
                   role="button"
-                  >All resources <span>18</span></a
+                  >All resources <span>20</span></a
                 ><a
                   aria-pressed="true"
                   class="active"
@@ -962,8 +840,8 @@
             </div>
             <div class="library-status">
               <p aria-live="polite" role="status">
-                Showing <strong>7</strong> of
-                <!-- -->18<!-- -->
+                Showing <strong>8</strong> of
+                20
                 <!-- -->resources
               </p>
               <span
@@ -985,675 +863,149 @@
               ></span>
             </div>
             <div class="resource-grid">
-              <article
-                class="resource-card"
-                data-resource-id="2"
-                id="resource-show-me-the-money"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Show Me The Money in a new tab"
-                  class="resource-main"
-                  href="https://showmethemoney.pro/dreams/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Show Me The Money website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-02.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >02<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="2" id="resource-show-me-the-money" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://showmethemoney.pro/dreams/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open Show Me The Money in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="resource-thumbnail--contain" src="../../assets/thumbnails/resource-02.webp?v=20261215" decoding="async" loading="lazy" alt="Show Me The Money website preview">
+                    <span class="resource-number">02 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
                     <h3>Show Me The Money</h3>
-                    <p>
-                      Explore the DREAMS Score opportunity map for business
-                      owners. Review a sample report and illustrate potential
-                      savings across operating costs, employee benefits, tax
-                      credits, funding, and growth.
-                    </p>
-                    <div class="resource-tags">
-                      <span>DREAMS Score</span><span>Savings illustration</span>
-                    </div>
+                    <p>Explore the DREAMS Score opportunity map for business owners. Review a sample report and illustrate potential savings across operating costs, employee benefits, tax credits, funding, and growth.</p>
+                    <div class="resource-tags"><span>DREAMS Score</span><span>Savings illustration</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>showmethemoney.pro/dreams</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Show Me The Money"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>showmethemoney.pro/dreams/?refid=AA0233</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Show Me The Money"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
-              <article
-                class="resource-card"
-                data-resource-id="3"
-                id="resource-dreams-tax"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Dreams Business Resources in a new tab"
-                  class="resource-main"
-                  href="https://dreams.tax/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Dreams Business Resources website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-03.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >03<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="19" id="resource-rd-credit-studio" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreams.tax/randd/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open R&amp;D Credit Studio in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="resource-thumbnail--contain" src="../../assets/thumbnails/resource-19.webp?v=20261215" decoding="async" loading="lazy" alt="R&amp;D Credit Studio website preview">
+                    <span class="resource-number">03 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
-                    <h3>Dreams Business Resources</h3>
-                    <p>
-                      A starting point for business owners exploring tax
-                      credits, technology, working capital, and tariff recovery.
-                      Find connected resources and a guide for the DREAMS Score
-                      conversation.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Business resources</span
-                      ><span>Tax-credit pathways</span>
-                    </div>
+                    <h3>R&amp;D Credit Studio</h3>
+                    <p>See examples of research and development activities, compare credit calculations and start a review with Tax Prep Advocates.</p>
+                    <div class="resource-tags"><span>Tax credits</span><span>Research activities</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>dreams.tax</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Dreams Business Resources"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>dreams.tax/randd/?refid=AA0233</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for R&amp;D Credit Studio"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
-              <article
-                class="resource-card"
-                data-resource-id="10"
-                id="resource-powered-agency"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Dreams Powered Agency in a new tab"
-                  class="resource-main"
-                  href="https://dreams.poweredagency.com/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Dreams Powered Agency website preview"
-                      class="resource-thumbnail--contain"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-10.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >10<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
-                  </div>
-                  <div class="resource-copy">
-                    <span class="category-label">Business solutions</span>
-                    <h3>Dreams Powered Agency</h3>
-                    <p>
-                      The Dreams-branded Powered Agency sign-in destination.
-                      Access your account using your existing credentials, or
-                      use the available password-recovery and sign-up links on
-                      the portal.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Account access</span><span>Password recovery</span>
-                    </div>
-                    <span class="access-note">Account sign-in required</span>
-                  </div>
-                  <div class="resource-link">
-                    <span>dreams.poweredagency.com</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Dreams Powered Agency"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
-              </article>
-              <article
-                class="resource-card"
-                data-resource-id="11"
-                id="resource-dbr-products"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open DBR Products Portfolio in a new tab"
-                  class="resource-main"
-                  href="https://dreamsfaststart.com/dbrproducts"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="DBR Products Portfolio website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-11.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >11<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="11" id="resource-dbr-products" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreamsfaststart.com/dbrproducts" target="_blank" rel="noopener noreferrer" aria-label="Open DBR Products Portfolio in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="" src="../../assets/thumbnails/resource-11.webp?v=20261215" decoding="async" loading="lazy" alt="DBR Products Portfolio website preview">
+                    <span class="resource-number">05 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
                     <h3>DBR Products Portfolio</h3>
-                    <p>
-                      Explore the DREAMS products, people, and platforms behind
-                      your next business conversation. Find connected pathways
-                      for tax savings, health benefits, insurance, AI, funding,
-                      and business growth.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Product discovery</span
-                      ><span>Business solutions</span>
-                    </div>
+                    <p>Explore the DREAMS products, people, and platforms behind your next business conversation. Find connected pathways for tax savings, health benefits, insurance, AI, funding, and business growth.</p>
+                    <div class="resource-tags"><span>Product discovery</span><span>Business solutions</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>dreamsfaststart.com/dbrproducts</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to DBR Products Portfolio"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>dreamsfaststart.com/dbrproducts</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for DBR Products Portfolio"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
-              <article
-                class="resource-card"
-                data-resource-id="12"
-                id="resource-dbr-portfolio"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Dreams Resource Portfolio in a new tab"
-                  class="resource-main"
-                  href="https://dreamsfaststart.com/portfolio"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Dreams Resource Portfolio website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-12.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >12<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="3" id="resource-dreams-tax" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreams.tax/" target="_blank" rel="noopener noreferrer" aria-label="Open Dreams.tax in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="" src="../../assets/thumbnails/resource-03.webp?v=20261215" decoding="async" loading="lazy" alt="Dreams.tax website preview">
+                    <span class="resource-number">06 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                  </div>
+                  <div class="resource-copy">
+                    <span class="category-label">Business solutions</span>
+                    <h3>Dreams.tax</h3>
+                    <p>A starting point for business owners exploring tax credits, technology, working capital, and tariff recovery. Find connected resources and a guide for the DREAMS Score conversation.</p>
+                    <div class="resource-tags"><span>Business resources</span><span>Tax-credit pathways</span></div>
+                    
+                  </div>
+                  <div class="resource-link"><span>dreams.tax</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Dreams.tax"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
+              </article>
+              <article class="resource-card" data-resource-id="10" id="resource-powered-agency" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreams.poweredagency.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Dreams Powered Agency in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="resource-thumbnail--contain" src="../../assets/thumbnails/resource-10.webp?v=20261215" decoding="async" loading="lazy" alt="Dreams Powered Agency website preview">
+                    <span class="resource-number">14 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                  </div>
+                  <div class="resource-copy">
+                    <span class="category-label">Business solutions</span>
+                    <h3>Dreams Powered Agency</h3>
+                    <p>The Dreams-branded Powered Agency sign-in destination. Access your account using your existing credentials, or use the available password-recovery and sign-up links on the portal.</p>
+                    <div class="resource-tags"><span>Account access</span><span>Password recovery</span></div>
+                    <span class="access-note">Account sign-in required</span>
+                  </div>
+                  <div class="resource-link"><span>dreams.poweredagency.com</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Dreams Powered Agency"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
+              </article>
+              <article class="resource-card" data-resource-id="12" id="resource-dbr-portfolio" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreamsfaststart.com/portfolio" target="_blank" rel="noopener noreferrer" aria-label="Open Dreams Resource Portfolio in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="" src="../../assets/thumbnails/resource-12.webp?v=20261215" decoding="async" loading="lazy" alt="Dreams Resource Portfolio website preview">
+                    <span class="resource-number">15 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
                     <h3>Dreams Resource Portfolio</h3>
-                    <p>
-                      Browse the wider Dreams Business Resources portfolio
-                      across business growth, AI, training, renewal income, and
-                      lifestyle. Find connected tools and programs, then follow
-                      the path that fits your goals.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Resource discovery</span
-                      ><span>Connected pathways</span>
-                    </div>
+                    <p>Browse the wider Dreams Business Resources portfolio across business growth, AI, training, renewal income, and lifestyle. Find connected tools and programs, then follow the path that fits your goals.</p>
+                    <div class="resource-tags"><span>Resource discovery</span><span>Connected pathways</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>dreamsfaststart.com/portfolio</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Dreams Resource Portfolio"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>dreamsfaststart.com/portfolio</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Dreams Resource Portfolio"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
-              <article
-                class="resource-card"
-                data-resource-id="17"
-                id="resource-dreams-score-report"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Dreams Score Report in a new tab"
-                  class="resource-main"
-                  href="https://dreamsscores.com/?refid=AA0233"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Dreams Score Report website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-17.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >17<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="17" id="resource-dreams-score-report" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreamsscores.com/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open Dreams Score Report in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="" src="../../assets/thumbnails/resource-17.webp?v=20261215" decoding="async" loading="lazy" alt="Dreams Score Report website preview">
+                    <span class="resource-number">19 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
                     <h3>Dreams Score Report</h3>
-                    <p>
-                      Explore the DREAMS Score business assessment and sample
-                      report. Start a conversation about potential savings, tax
-                      credits, operational opportunities, and the next
-                      specialist connection for your business.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Business assessment</span
-                      ><span>Personal referral link</span>
-                    </div>
-                    <span class="access-note"
-                      >Referral ID can be personalized below</span
-                    >
+                    <p>Explore the DREAMS Score business assessment and sample report. Start a conversation about potential savings, tax credits, operational opportunities, and the next specialist connection for your business.</p>
+                    <div class="resource-tags"><span>Business assessment</span><span>Personal referral link</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>dreamsscores.com/?refid=AA0233</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Dreams Score Report"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>dreamsscores.com/?refid=AA0233</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Dreams Score Report"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
-              <article
-                class="resource-card"
-                data-resource-id="18"
-                id="resource-join-dreams"
-                style="--accent-color: #e7bd70"
-              >
-                <a
-                  aria-label="Open Join Dreams in a new tab"
-                  class="resource-main"
-                  href="https://dreamsresources.com/join/?refid=AA0233"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  ><div class="resource-thumbnail">
-                    <img
-                      alt="Join Dreams website preview"
-                      decoding="async"
-                      height="600"
-                      loading="lazy"
-                      src="../../assets/thumbnails/resource-18.webp"
-                      width="960"
-                    /><span class="resource-number"
-                      >18<!-- -->
-                      /
-                      <!-- -->18</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right resource-art-arrow"
-                      fill="none"
-                      height="18"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="18"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg>
+              <article class="resource-card" data-resource-id="18" id="resource-join-dreams" style="--accent-color: #e7bd70">
+                <a class="resource-main" href="https://dreamsresources.com/join/?refid=AA0233" target="_blank" rel="noopener noreferrer" aria-label="Open Join Dreams in a new tab">
+                  <div class="resource-thumbnail">
+                    <img class="" src="../../assets/thumbnails/resource-18.webp?v=20261215" decoding="async" loading="lazy" alt="Join Dreams website preview">
+                    <span class="resource-number">20 / 20</span>
+                    <svg class="resource-art-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg>
                   </div>
                   <div class="resource-copy">
                     <span class="category-label">Business solutions</span>
                     <h3>Join Dreams</h3>
-                    <p>
-                      Discover the DREAMS independent-agent partner opportunity.
-                      Explore the available business resources, referral tools,
-                      training, and agent support, then follow the steps to get
-                      started through your referring agent.
-                    </p>
-                    <div class="resource-tags">
-                      <span>Partner opportunity</span><span>Agent signup</span>
-                    </div>
-                    <span class="access-note"
-                      >Referral ID can be personalized below</span
-                    >
+                    <p>Discover the DREAMS independent-agent partner opportunity. Explore the available business resources, referral tools, training, and agent support, then follow the steps to get started through your referring agent.</p>
+                    <div class="resource-tags"><span>Partner opportunity</span><span>Agent signup</span></div>
+                    
                   </div>
-                  <div class="resource-link">
-                    <span>dreamsresources.com/join/?refid=AA0233</span
-                    ><svg
-                      class="lucide lucide-arrow-up-right"
-                      fill="none"
-                      height="17"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="17"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M7 7h10v10"></path>
-                      <path d="M7 17 17 7"></path>
-                    </svg></div></a
-                ><button
-                  aria-label="Copy deep link to Join Dreams"
-                  class="resource-share"
-                  title="Copy resource link"
-                >
-                  <svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="14"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line>
-                  </svg>
-                  <span>Share</span>
-                </button>
+                  <div class="resource-link"><span>dreamsresources.com/join/?refid=AA0233</span><svg class="" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></svg></div>
+                </a>
+                <button class="resource-share" type="button" aria-label="Share card for Join Dreams"><svg class="" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg><span>Share card</span></button>
               </article>
             </div>
           </section>
@@ -1720,7 +1072,7 @@
                     <path d="M7 17 17 7"></path></svg></span></a
               ><a
                 class="path-card"
-                href="https://renewalsforlife.info/"
+                href="https://renewalsforlife.info/?refid=AA0233"
                 rel="noopener noreferrer"
                 style="--accent-color: #e7bd70"
                 target="_blank"
@@ -1808,160 +1160,6 @@
                     <path d="M7 7h10v10"></path>
                     <path d="M7 17 17 7"></path></svg></span
               ></a>
-            </div>
-          </section>
-          <section
-            aria-labelledby="personalize-links-heading"
-            class="referral-section"
-            id="personalize-links"
-          >
-            <div class="referral-panel">
-              <div class="referral-intro">
-                <span aria-hidden="true" class="referral-icon"
-                  ><svg
-                    class="lucide lucide-link2"
-                    fill="none"
-                    height="22"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    viewBox="0 0 24 24"
-                    width="22"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
-                    <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
-                    <line x1="8" x2="16" y1="12" y2="12"></line></svg
-                ></span>
-                <h2 id="personalize-links-heading">PERSONALIZE YOUR LINKS</h2>
-                <p class="referral-subtitle">Enter your Dreams agent ID once</p>
-                <p class="referral-description">
-                  Apply your ID to
-                  <!-- -->7<!-- -->
-                  supported resources across this hub. Only supported referral
-                  sites are personalized; all other links stay unchanged.
-                </p>
-                <p class="referral-supported">
-                  Renewals for Life · Show Me The Money · DBR Products Portfolio
-                  · Renewals for Lifestyle · Financial Freedom Command Center ·
-                  DREAMS Scores · Dreams Resources Join
-                </p>
-              </div>
-              <div class="referral-controls">
-                <form class="referral-form" novalidate="">
-                  <label for="_R_1j_">Dreams agent ID</label>
-                  <div class="referral-input-row">
-                    <input
-                      aria-describedby="_R_1j_-help"
-                      aria-invalid="false"
-                      autocapitalize="characters"
-                      autocomplete="off"
-                      class="referral-input"
-                      id="_R_1j_"
-                      name="dreams-agent-id"
-                      spellcheck="false"
-                      type="text"
-                      value="AA0233"
-                    /><button class="referral-save" type="submit">
-                      <svg
-                        aria-hidden="true"
-                        class="lucide lucide-save"
-                        fill="none"
-                        height="16"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        viewBox="0 0 24 24"
-                        width="16"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
-                        ></path>
-                        <path
-                          d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"
-                        ></path>
-                        <path d="M7 3v4a1 1 0 0 0 1 1h7"></path></svg
-                      >Save ID
-                    </button>
-                  </div>
-                  <p class="referral-help" id="_R_1j_-help">
-                    Use AA + 4 digits (AA0233), or just 4 digits (0233). Leading
-                    zeros are retained.
-                  </p>
-                </form>
-                <div
-                  aria-atomic="true"
-                  aria-live="polite"
-                  class="referral-status"
-                  role="status"
-                >
-                  <p>
-                    Original links unchanged. 0 of 7 supported resources
-                    personalized.
-                  </p>
-                  <p class="referral-persistence">
-                    The example ID is not applied until you select Save ID.
-                  </p>
-                </div>
-                <div class="referral-actions">
-                  <button class="referral-secondary" type="button">
-                    <svg
-                      aria-hidden="true"
-                      class="lucide lucide-trash2"
-                      fill="none"
-                      height="15"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="15"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M3 6h18"></path>
-                      <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
-                      <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
-                      <line x1="10" x2="10" y1="11" y2="17"></line>
-                      <line x1="14" x2="14" y1="11" y2="17"></line></svg
-                    >Clear saved ID</button
-                  ><button class="referral-secondary" disabled="" type="button">
-                    <svg
-                      aria-hidden="true"
-                      class="lucide lucide-copy"
-                      fill="none"
-                      height="15"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      viewBox="0 0 24 24"
-                      width="15"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect
-                        height="14"
-                        rx="2"
-                        ry="2"
-                        width="14"
-                        x="8"
-                        y="8"
-                      ></rect>
-                      <path
-                        d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
-                      ></path></svg
-                    >Copy personalized hub link
-                  </button>
-                </div>
-                <div
-                  aria-atomic="true"
-                  aria-live="polite"
-                  class="referral-copy-status"
-                  role="status"
-                ></div>
-              </div>
             </div>
           </section>
           <section class="closing">
@@ -2214,111 +1412,17 @@
             destination’s terms before acting.
           </p>
         </footer>
-        <nav aria-label="Page section navigation" class="scroll-rail">
-          <button
-            aria-label="At top of page"
-            class="scroll-rail__arrow"
-            disabled=""
-            title="At top of page"
-            type="button"
-          >
-            <svg
-              aria-hidden="true"
-              class="lucide lucide-arrow-up"
-              fill="none"
-              height="18"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-              viewBox="0 0 24 24"
-              width="18"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path d="m5 12 7-7 7 7"></path>
-              <path d="M12 19V5"></path>
-            </svg>
-          </button>
-          <div class="scroll-rail__dots">
-            <button
-              aria-current="location"
-              aria-label="Go to Top"
-              class="scroll-rail__section"
-              title="Top"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Categories"
-              class="scroll-rail__section"
-              title="Categories"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Featured resources"
-              class="scroll-rail__section"
-              title="Featured resources"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Resource collection"
-              class="scroll-rail__section"
-              title="Resource collection"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Find your path"
-              class="scroll-rail__section"
-              title="Find your path"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Personalize your links"
-              class="scroll-rail__section"
-              title="Personalize your links"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span></button
-            ><button
-              aria-label="Go to Footer"
-              class="scroll-rail__section"
-              title="Footer"
-              type="button"
-            >
-              <span aria-hidden="true" class="scroll-rail__dot"></span>
-            </button>
-          </div>
-          <button
-            aria-label="Next section: Categories"
-            class="scroll-rail__arrow"
-            title="Next section: Categories"
-            type="button"
-          >
-            <svg
-              aria-hidden="true"
-              class="lucide lucide-arrow-down"
-              fill="none"
-              height="18"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-              viewBox="0 0 24 24"
-              width="18"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path d="M12 5v14"></path>
-              <path d="m19 12-7 7-7-7"></path>
-            </svg>
-          </button>
-        </nav>
       </div>
     </div>
-    <script defer="" src="../../resources.js?v=20261208-2"></script>
-    <script defer="" src="../../app.js?v=20261208-2"></script>
+    <script defer="" src="../../resources.js?v=20261215-12"></script>
+    <script defer="" src="../../app.js?v=20261215-12"></script>
+    <dialog id="manual-copy" aria-labelledby="manual-heading" aria-describedby="manual-help">
+      <form method="dialog">
+        <h2 id="manual-heading">Copy Link</h2>
+        <p id="manual-help">Use your device’s Copy command on the selected link.</p>
+        <input class="referral-input" aria-label="Link to copy" readonly autofocus>
+        <button type="submit" class="referral-save">Close</button>
+      </form>
+    </dialog>
   </body>
 </html>
