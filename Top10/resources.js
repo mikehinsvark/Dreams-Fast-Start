@@ -215,6 +215,7 @@ window.DREAMS_HUB = {
     {
       id: 10,
       slug: "powered-agency",
+      thumbnail: "assets/thumbnails/resource-10.webp?v=20261216-agency",
       name: "Dreams Powered Agency",
       url: "https://dreams.poweredagency.com/",
       category: "business",
