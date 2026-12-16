@@ -297,6 +297,19 @@ window.DREAMS_HUB = {
       keyUses: ["Partner opportunity", "Agent signup"],
       accessNote: "",
     },
+    {
+      id: 21,
+      slug: "strategic-partners",
+      name: "Strategic Partners",
+      url: "https://strategicpartners.pro/",
+      category: "business",
+      tagline: "Introduce a business owner to DREAMS",
+      description:
+        "Choose your profession and get a script for introducing a business owner to DREAMS. Follow the five steps to connect your client with specialists who review tax credits, payroll costs, and employee benefits.",
+      keyUses: ["Partner program", "Introduction scripts"],
+      accessNote: "",
+      thumbnail: "assets/thumbnails/resource-21.webp?v=20261216-partners",
+    },
   ],
   featuredIds: [10, 1, 6, 3, 4, 5],
 };
