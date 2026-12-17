@@ -51,7 +51,7 @@
         dacInput.removeAttribute('aria-invalid');
         dacStatus.textContent = dacId
           ? `#21 and #22 use DAC ID ${id}. ${sessionOnly ? 'For this visit only.' : 'Saved on this device.'}`
-          : `#21 and #22 use DREAMS ID ${id}.`;
+          : '';
       }
 
       function saveFundingId(id) {
@@ -63,7 +63,7 @@
         dacId = id;
         dacInput.value = id || '';
         applyFundingId();
-        if (!id && sessionOnly) dacStatus.textContent += ' Could not clear device storage.';
+        if (!id && sessionOnly) dacStatus.textContent = 'Could not clear device storage.';
       }
 
       dacForm.addEventListener('submit', event => {
