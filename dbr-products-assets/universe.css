@@ -7,8 +7,8 @@
   --cyan: #47fff6;
   --nav-height: clamp(74px,5.4vw,94px);
 }
-/* These three surfaces keep the navy palette even on the light page. */
-:root, .site-header, .overview-strip, #agent-id {
+/* Keep the navigation and agent ID panels navy on the light page. */
+:root, .site-header, .overview-strip, #agent-id, #dac-id {
   --ink: #f4faff;
   --body: #c5d7e8;
   --muted: #a4bdd1;
@@ -25,7 +25,7 @@
   --error: #ff9da4;
   color-scheme:dark;
 }
-.site-header, .overview-strip, #agent-id { color:var(--ink) }
+.site-header, .overview-strip, #agent-id, #dac-id { color:var(--ink) }
 :root[data-theme="light"] {
   --ink: #061a39;
   --body: #26476a;

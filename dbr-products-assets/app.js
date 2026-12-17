@@ -8,6 +8,11 @@
       const status = document.getElementById('agentIdStatus');
       const clearButton = document.getElementById('agentIdClear');
       if (!form || !input || !status || !clearButton) return;
+      const DAC_KEY = 'dbr-products-dac-id';
+      const dacForm = document.getElementById('dacIdForm');
+      const dacInput = document.getElementById('dacIdInput');
+      const dacStatus = document.getElementById('dacIdStatus');
+      const dacClear = document.getElementById('dacIdClear');
 
       const referralLinks = Array.from(document.querySelectorAll('a[href*="refid="], a[data-agent-referral]')).filter((link) => {
         try {
@@ -21,6 +26,63 @@
         link.dataset.referralOriginal = link.getAttribute('href');
       });
 
+      // The optional DAC ID belongs just to the two funding cards, including their posters.
+      const fundingLinks = referralLinks.filter(link => link.dataset.agentReferral === 'dac');
+      const dreamsLinks = referralLinks.filter(link => link.dataset.agentReferral !== 'dac');
+      let dreamsId = DEFAULT_AGENT_ID;
+      let dacId = null;
+      let sessionOnly = false;
+      function normalizeDacId(value) {
+        const code = (value || '').trim();
+        return /^(?:AA\d{4,8}|\d{9})$/i.test(code) ? code.toUpperCase() : null;
+      }
+      try { dacId = normalizeDacId(localStorage.getItem(DAC_KEY)); } catch (_) {}
+      dacInput.value = dacId || '';
+
+      function applyFundingId() {
+        const id = dacId || dreamsId;
+        fundingLinks.forEach(link => {
+          const url = new URL(link.dataset.referralOriginal);
+          url.pathname = url.pathname.replace(/\/AA0233$/, '/' + id);
+          link.href = url.href;
+        });
+        dacClear.hidden = !dacId;
+        dacStatus.classList.remove('is-error');
+        dacInput.removeAttribute('aria-invalid');
+        dacStatus.textContent = dacId
+          ? `#21 and #22 use DAC ID ${id}. ${sessionOnly ? 'For this visit only.' : 'Saved on this device.'}`
+          : `#21 and #22 use DREAMS ID ${id}.`;
+      }
+
+      function saveFundingId(id) {
+        sessionOnly = false;
+        try {
+          if (id) localStorage.setItem(DAC_KEY, id);
+          else localStorage.removeItem(DAC_KEY);
+        } catch (_) { sessionOnly = true; }
+        dacId = id;
+        dacInput.value = id || '';
+        applyFundingId();
+        if (!id && sessionOnly) dacStatus.textContent += ' Could not clear device storage.';
+      }
+
+      dacForm.addEventListener('submit', event => {
+        event.preventDefault();
+        const code = normalizeDacId(dacInput.value);
+        if (!code) {
+          dacStatus.textContent = `Enter the 9 digits of your DAC ID, without spaces or a link. #21 and #22 still use ${dacId || dreamsId}.`;
+          dacStatus.classList.add('is-error');
+          dacInput.setAttribute('aria-invalid', 'true');
+          dacInput.focus();
+          return;
+        }
+        saveFundingId(code);
+      });
+      dacClear.addEventListener('click', () => {
+        saveFundingId(null);
+        dacInput.focus();
+      });
+
       function normalizeAgentId(value) {
         const compact = String(value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
         if (/^\d{4}$/.test(compact)) return 'AA' + compact;
@@ -29,7 +91,9 @@
       }
 
       function applyAgentId(agentId) {
-        referralLinks.forEach((link) => {
+        dreamsId = agentId;
+        applyFundingId();
+        dreamsLinks.forEach((link) => {
           const url = new URL(link.dataset.referralOriginal, window.location.href);
           const referralType = link.getAttribute('data-agent-referral');
 
@@ -65,7 +129,7 @@
       function useDefaultAgentId(message) {
         applyAgentId(DEFAULT_AGENT_ID);
         input.value = '';
-        setStatus(message || `Using the default ${DEFAULT_AGENT_ID} link on ${referralLinks.length} personal links.`);
+        setStatus(message || `Using the default DREAMS ID ${DEFAULT_AGENT_ID}.`);
       }
 
       let savedId = null;
@@ -78,11 +142,11 @@
       if (sharedId) {
         input.value = sharedId;
         applyAgentId(sharedId);
-        setStatus(`${referralLinks.length} personal links are ready with ${sharedId}. Save ID to remember it on this device.`);
+        setStatus(`Using DREAMS ID ${sharedId}. Save ID to remember it on this device.`);
       } else if (savedId) {
         input.value = savedId;
         applyAgentId(savedId);
-        setStatus(`${referralLinks.length} personal links are ready with ${savedId}.`);
+        setStatus(`Your DREAMS links use ${savedId}.`);
       } else {
         useDefaultAgentId();
       }
@@ -101,7 +165,7 @@
         input.value = agentId;
         applyAgentId(agentId);
         syncPageAgentId(agentId);
-        setStatus(`Saved ${agentId}. ${referralLinks.length} personal links now use your code.`);
+        setStatus(`Your DREAMS links now use ${agentId}.`);
       });
 
       clearButton.addEventListener('click', () => {
@@ -109,7 +173,7 @@
           localStorage.removeItem(STORAGE_KEY);
         } catch (_) {}
         syncPageAgentId(null);
-        useDefaultAgentId(`Saved ID cleared. Using the default ${DEFAULT_AGENT_ID} link on ${referralLinks.length} personal links.`);
+        useDefaultAgentId(`Saved DREAMS ID cleared. Using the default ${DEFAULT_AGENT_ID}.`);
       });
     })();
 

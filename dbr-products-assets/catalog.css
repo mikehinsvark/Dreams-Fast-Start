@@ -19,13 +19,16 @@ input::placeholder{color:var(--muted);opacity:1}
 #search-status{font-size:14px;color:var(--body);margin:8px 0 0 1.5em}
 .agent-personalize,#empty,.next-step{padding:clamp(24px,2.5vw,44px);background:radial-gradient(ellipse at 24% 0,#00efd20a,transparent 69%),linear-gradient(118deg,var(--surface),var(--panel));box-shadow:var(--shadow);border:1px solid var(--line);border-radius:22px}
 .agent-personalize{border-top:3px solid var(--accent,var(--aqua))}
-[data-theme="light"] #agent-id{
+[data-theme="light"] :is(#agent-id,#dac-id){
   background:radial-gradient(ellipse at 20% 0,#06495999,transparent 68%),linear-gradient(112deg,#031425,#08223b);
   box-shadow:0 10px 25px #09294724;
   --muted:#bbd1e4
 }
-#agent-id .agent-id-input{background:#020f1e;border-color:#5099ad;caret-color:var(--aqua)}
-#agent-id .agent-id-input:focus{border-color:var(--aqua);box-shadow:0 0 0 3px #42f3e41f}
+:is(#agent-id,#dac-id) .agent-id-input{background:#020f1e;border-color:#5099ad;caret-color:var(--aqua)}
+:is(#agent-id,#dac-id) .agent-id-input:focus{border-color:var(--aqua);box-shadow:0 0 0 3px #42f3e41f}
+#dac-id{--accent:var(--aqua);margin-bottom:24px}
+#dac-id strong{color:var(--gold)}
+#dacIdStatus{overflow-wrap:anywhere}
 .agent-personalize-inner>div{flex:1}
 .agent-personalize-inner form{width:42%;min-width:0}
 .agent-personalize h2{font-size:clamp(24px,2vw,34px)}
@@ -93,6 +96,8 @@ input::placeholder{color:var(--muted);opacity:1}
   :is(#discover,#benefits,#protection,#capital) .card-img-wrap{aspect-ratio:auto;min-height:min(23vw,398px)}
   :is(#discover,#benefits,#protection,#capital) .card-body{align-self:stretch;justify-content:center}
   :is(#discover,#benefits,#protection,#capital) .card-link{margin-top:0}
+  #capital .card-body{justify-content:flex-start}
+  #capital .card-link{margin-top:auto}
 }
 .insurance-setup-row{margin-top:25px;text-align:center}
 .insurance-setup-button{gap:12px;display:inline-flex;color:var(--accent);padding:12px 24px;font-weight:600;border:1px solid var(--border);border-radius:15px;background:var(--wash);justify-content:center}
