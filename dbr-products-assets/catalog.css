@@ -107,7 +107,9 @@ input::placeholder{color:var(--muted);opacity:1}
 .income-lifestyle-card .card-body{align-self:center;padding:clamp(24px,3vw,52px)}
 .income-lifestyle-card .card-title,#cloudwrx .card-title{font-size:clamp(24px,1.86vw,32px)}
 .income-lifestyle-card .card-img-wrap{aspect-ratio:auto;min-height:min(30vw,540px)}
-.income-lifestyle-card img,#cloudwrx img{object-fit:cover}
+.income-lifestyle-card img{object-fit:contain}
+#cloudwrx img{object-fit:cover}
+.income-example-note{font-size:12px;color:var(--body);line-height:1.45;margin:0 0 16px}
 .income-art-caption,.cloudwrx-art-caption{position:absolute;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;inset:0;padding:7%;gap:.55em;text-shadow:0 2px 8px #00122b88;background:linear-gradient(transparent 15%,#011633cf 95%);color:#fff}
 .income-art-caption strong,.cloudwrx-art-caption strong{line-height:1.04;letter-spacing:-.025em;font-size:clamp(26px,2.54vw,44px)}
 .income-art-caption em{color:#ffe498}

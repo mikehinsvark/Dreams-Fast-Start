@@ -50,7 +50,7 @@
         dacStatus.classList.remove('is-error');
         dacInput.removeAttribute('aria-invalid');
         dacStatus.textContent = dacId
-          ? `#21 and #22 use DAC ID ${id}. ${sessionOnly ? 'For this visit only.' : 'Saved on this device.'}`
+          ? `#22 and #23 use DAC ID ${id}. ${sessionOnly ? 'For this visit only.' : 'Saved on this device.'}`
           : '';
       }
 
@@ -70,7 +70,7 @@
         event.preventDefault();
         const code = normalizeDacId(dacInput.value);
         if (!code) {
-          dacStatus.textContent = `Enter the 9 digits of your DAC ID, without spaces or a link. #21 and #22 still use ${dacId || dreamsId}.`;
+          dacStatus.textContent = `Enter the 9 digits of your DAC ID, without spaces or a link. #22 and #23 still use ${dacId || dreamsId}.`;
           dacStatus.classList.add('is-error');
           dacInput.setAttribute('aria-invalid', 'true');
           dacInput.focus();
@@ -99,7 +99,7 @@
 
           if (referralType === 'path') {
             // Always start from the captured source URL so repeated changes do not compound.
-            url.pathname = url.pathname.replace(/\/AA0233\/?$/, '/' + agentId);
+            url.pathname = url.pathname.replace(/\/AA0233(\/?)$/, '/' + agentId + '$1');
             url.searchParams.delete('refid');
           } else if (referralType === 'query') {
             // Explicit query links always carry an ID, including the default representative.
