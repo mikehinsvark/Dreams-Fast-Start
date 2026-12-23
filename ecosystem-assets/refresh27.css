@@ -1,0 +1,32 @@
+:root{--night:#030d1d;--ice:#55edff;--sun:#ffd076;--wash:#07162a;--art:url(hero-dark.webp)}
+html[data-theme=light]{--night:#f0f6ff;--wash:white;--sun:#875000;--ice:#006095;--art:url(hero-light.webp)}
+body{background:var(--night)!important}
+.sky,#launch{width:min(94%,1280px);margin:24px auto;position:relative}
+.sky{isolation:isolate;overflow:hidden;border-radius:28px;box-shadow:0 15px 50px #0017321a,inset 0 0 0 1px #62cfff44;background:var(--wash)}
+.sky:before{content:"";position:absolute;inset:0 0 0 32%;background:var(--art) center/cover;mask-image:linear-gradient(90deg,transparent,#000 36%);z-index:-1;animation:orbit27 13s ease-in-out infinite alternate}
+@keyframes orbit27{to{transform:scale(1.06)}}
+.skytext{padding:clamp(32px,4vw,64px);color:var(--white)}
+.skytext b{color:var(--sun);letter-spacing:.17em;font-size:11px}
+.skytext h1{font:800 clamp(48px,5.25vw,79px)/1.01 Arial,sans-serif;letter-spacing:-.065em;margin:18px 0;color:inherit}
+.skytext h1 span{background:linear-gradient(100deg,#5fffe3,#38caff 52%,#b099ff);background-clip:text;color:transparent}
+[data-theme=light] .skytext h1 span{background-image:linear-gradient(100deg,#007672,#006dd1,#6f3bc6)}
+.skytext p{max-width:min(40%,420px);font-size:18px;line-height:1.5;color:var(--muted)}
+.skytext>div{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.skytext a{display:inline-flex;align-items:center;padding:14px 20px;background:#102543;color:white;border:1px solid #6081a9;border-radius:12px;font:bold 14px Arial;text-decoration:none}
+.skytext a:first-child{background:linear-gradient(115deg,#ffedac,#ffbd48);color:#122039;border-color:#ffc353}
+#launch{scroll-margin-top:96px;margin:32px auto 40px}
+#launch h2{font:700 27px Arial;letter-spacing:-.04em;margin-bottom:16px;color:var(--white)}
+.launchgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.launchgrid a{display:flex;align-items:center;gap:15px;border-radius:17px;padding:19px;color:var(--white);text-decoration:none;background:linear-gradient(110deg,color-mix(in srgb,var(--gl) 12%,transparent),transparent 74%),var(--wash);border:1px solid color-mix(in srgb,var(--gl) 32%,var(--wash));box-shadow:0 6px 18px #001a420a;transition:.2s}
+.launchgrid svg{flex:none;width:46px;height:46px;padding:10px;stroke:var(--gl);fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;background:linear-gradient(140deg,#223957,#040f24);border-radius:13px;box-shadow:0 4px 10px #00173230,inset 0 1px 1px #ffffff50}
+.launchgrid strong,.launchgrid small{display:block;line-height:1.35}
+.launchgrid strong{font-size:16px}
+.launchgrid small{margin-top:4px;color:var(--muted);font-size:13px}
+.launchgrid i{margin-left:auto;font:20px Arial;color:var(--ice)}
+.launchgrid a:hover,.skytext a:hover{transform:translateY(-3px);border-color:var(--gl);box-shadow:0 9px 25px #007fb729}
+.ecosystem .site-card{background:linear-gradient(135deg,color-mix(in srgb,var(--tone) 9%,var(--wash)),var(--wash) 70%);border-radius:18px;border-top:3px solid var(--tone);box-shadow:0 8px 24px #00142a10}
+.ecosystem .card-name{font-size:1.08rem;letter-spacing:-.025em}
+@media(max-width:1030px){.launchgrid{grid-template-columns:1fr 1fr}.skytext p{font-size:16px}}
+@media(max-width:760px){.launchgrid{grid-template-columns:1fr}.skytext{padding:28px 16px 54vw;text-align:center}.skytext h1{font-size:10.8vw}.skytext p{margin:auto;max-width:380px}.skytext b{font-size:9px}.skytext>div{justify-content:center;gap:6px}.skytext a{font-size:12px;padding:12px 9px}.sky:before{inset:auto 0 0;height:54vw;mask-image:linear-gradient(transparent,black 25%)}.launchgrid a{padding:14px;gap:11px}.launchgrid strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.sky:before{animation:none}.launchgrid a{transition:none}}
+#directory{scroll-margin-top:100px}
