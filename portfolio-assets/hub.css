@@ -356,3 +356,5 @@ body.show-rail .portfolio-scroll-nav,.portfolio-scroll-nav:focus-within{opacity:
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media(forced-colors:active){.hero-copy h1 em{background:none;color:CanvasText}}
+
+.resource-number{display:inline-block;letter-spacing:.06em;font-variant-numeric:tabular-nums;background:rgba(var(--hue),.14);border:1px solid rgba(var(--hue),.32);padding:3px 7px;border-radius:6px;margin-right:5px;box-shadow:0 2px 5px #0016300a}

@@ -25,7 +25,7 @@
     return `<a class="resource" data-path="${escape(shown)}" href="${escape(r.url)}" target="_blank" rel="noopener">
       <div class="image-wrap"><img src="${escape(r.image)}" alt="" loading="lazy" decoding="async"></div>
       <div class="resource-body">
-        <div class="meta"><span class="tag">${escape(labels[shown] || shown)}</span>
+        <div class="meta"><span class="tag"><span class="resource-number">${r.number}</span> ${escape(labels[shown] || shown)}</span>
         ${r.featuredLabel ? `<span class="new-resource-badge">${escape(r.featuredLabel)}</span>` : ''}</div>
         <h3>${escape(r.title)}</h3><p>${escape(r.description)}</p>
         <span class="visit">Explore resource <span aria-hidden="true">↗</span></span>
@@ -77,11 +77,11 @@
   async function load() {
     results.textContent = 'Loading resources…';
     try {
-      const response = await fetch('/portfolio-assets/resources.json?v=portfolio-20261124-three-resources');
+      const response = await fetch('/portfolio-assets/resources.json?v=portfolio-52-20261223');
       if (!response.ok) throw new Error('Catalogue unavailable');
-      resources = (await response.json()).map(r => {
+      resources = (await response.json()).map((r,index) => {
         const keys = pathways(r);
-        return {...r, keys, text: [r.title, r.description, r.featuredLabel, ...keys.map(k => labels[k])].join(' ').toLowerCase()};
+        return {...r, number:String(index+1).padStart(2,"0"), keys, text: [r.title, r.description, r.featuredLabel, ...keys.map(k => labels[k])].join(' ').toLowerCase()};
       });
       byId('resource-count').textContent = resources.length;
       render();
