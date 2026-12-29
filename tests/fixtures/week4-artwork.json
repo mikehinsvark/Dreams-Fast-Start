@@ -1,0 +1,37 @@
+{
+  "ai-weekly": {
+    "sourceFile": "pasted_file_Ss0MT4_image.png",
+    "sourceSHA256": "2636139f3cb40628b5ccea2a51a8e5b60dd6b6209c784421de554c68174148ec",
+    "width": 1998,
+    "height": 1125,
+    "webpSHA256": "64e6072bc9abfa21ebdf7c95a1f7d269b33d9baa16187b38d2b9fee3f3a8a54d"
+  },
+  "humanos-dark": {
+    "sourceFile": "Luminousbluehouralpineascent.png",
+    "sourceSHA256": "96893837a3715a14af1f7a6f91aa0ca25d01db2f8019784946be24ab8f38cb45",
+    "width": 1585,
+    "height": 992,
+    "webpSHA256": "b506513d1378fa2a60723697149b484db2e8a0ab1b0caeb8dc251e2f5712ad61"
+  },
+  "humanos-light": {
+    "sourceFile": "ChatGPTImageDec14,2026,09_36_24AM.webp",
+    "sourceSHA256": "a3479cfdb2089509a5ae392b4b994d2ed57dac242f5d6da1b773edbcf8d2d3b9",
+    "width": 1586,
+    "height": 992,
+    "webpSHA256": "cbec8daf449a1f5d3863950b42736e2d96a8db72c614a542d276ba20b058a561"
+  },
+  "ai-lab-light": {
+    "sourceFile": "ChatGPTImageDec12,2026,11_27_31PM-2.png",
+    "sourceSHA256": "25900534596f03ef0a61535dedf905591c9cfa14ec8bee7aed1edbee5ff0eead",
+    "width": 1672,
+    "height": 941,
+    "webpSHA256": "4ea5c60daaa4c34feedb6bc832ca71b2c36594f7e3fe82eacded9bd0c4c2ab9f"
+  },
+  "ai-lab-dark": {
+    "sourceFile": "ChatGPTImageDec12,2026,11_27_31PM-1.png",
+    "sourceSHA256": "965a43250bc78872e13e3d6b7314532e11e63d1434a6b0e51723001947ce3f01",
+    "width": 1672,
+    "height": 941,
+    "webpSHA256": "96c1cf3644a44e837715890fc8660661859bf7f63909daf08e3bffb5dd3bf4a4"
+  }
+}

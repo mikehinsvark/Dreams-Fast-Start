@@ -10,6 +10,7 @@ import re
 import sys
 from bs4 import BeautifulSoup, Comment
 from playwright.sync_api import sync_playwright, expect
+from week4_legacy_normalization import normalize_week4_for_legacy
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = Path(__file__).parent / 'fixtures/featured-destinations-baseline.json'
@@ -96,7 +97,7 @@ def fingerprint(soup):
 
 def check_baseline():
     baseline = json.loads(BASELINE.read_text())
-    after = BeautifulSoup((ROOT / 'index.html').read_text(), 'html.parser')
+    after = BeautifulSoup(normalize_week4_for_legacy((ROOT / 'index.html').read_text()), 'html.parser')
     cards = after.select('article.fs-featured-destination.card')
     assert len(cards) == 8, f'Expected exactly eight semantic cards, found {len(cards)}'
     assert len(after.select('.fs-featured-destination')) == 8

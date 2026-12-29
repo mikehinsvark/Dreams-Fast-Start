@@ -54,9 +54,9 @@ HEADERS = {
         'WK3',
     ),
     'week5': (
-        'SETTING UP YOUR AI AGENT TEAM',
-        '4-Agent Architecture · DBR AI Council · Your Digital Mind · 24/7',
-        '📧 Subject: Week 4: Deploy Your AI Agent Team — Work Smarter, Scale Faster',
+        'AI LEVERAGE LAB + MY HUMANOS',
+        'Clearer Thinking · Practical AI Workflows · Human Judgment',
+        '📧 Subject: Week 4: Upgrade the Operator. Multiply the Work.',
         'WK4',
     ),
 }

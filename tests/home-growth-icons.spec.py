@@ -16,6 +16,7 @@ import sys
 
 from bs4 import BeautifulSoup
 from playwright.sync_api import expect, sync_playwright
+from week4_legacy_normalization import normalize_week4_for_legacy
 
 BASE = urldefrag(sys.argv[1] if len(sys.argv) > 1 else 'http://127.0.0.1:8081/')[0]
 FIXTURE = Path(__file__).parent / 'fixtures/home-growth-icons-baseline.json'
@@ -40,7 +41,7 @@ def digest(value):
 
 def snapshot(markup, allow_growth=False):
     """Preserve source copy/structure while permitting only the ten routing literals."""
-    soup = BeautifulSoup(markup, 'html.parser')
+    soup = BeautifulSoup(normalize_week4_for_legacy(markup), 'html.parser')
     # Additive destination cards have dedicated layout/link/preservation tests.
     # Continue comparing every original lesson, link and handler to the fixture.
     for card in soup.select('.fs-featured-destination'):
@@ -231,14 +232,16 @@ def run():
                                     if selector == TILES:
                                         image = target.locator('.fs-tile-icon.fs-home-color-tile img.fs-home-tile-img')
                                         labels = target.locator(':scope > span:not(.fs-tile-icon),:scope > small')
-                                        assert norm(' '.join(labels.all_text_contents())) == record['text']
+                                        expected_text = 'Week 4 AI + HumanOS' if "'week5'" in record['onclick'] else record['text']
+                                        assert norm(' '.join(labels.all_text_contents())) == expected_text
                                         for label in target.locator(':scope > span:not(.fs-tile-icon),:scope > small').all():
                                             if norm(label.text_content()): fit(label, target)
                                     else:
                                         expect(target).to_have_class(re.compile(r'\bfs-home-color-card\b'))
                                         heading = target.locator('.ct.fs-home-card-heading')
                                         title = heading.locator('span.fs-home-card-title')
-                                        assert norm(title.text_content()) == record['title']
+                                        expected_title = 'Week 4 · AI Leverage + HumanOS' if "'week5'" in record['onclick'] else record['title']
+                                        assert norm(title.text_content()) == expected_title
                                         fit(title, target)
                                         expect(heading.locator('span.fs-home-card-icon')).to_have_attribute('aria-hidden', 'true')
                                         image = heading.locator('span.fs-home-card-icon > img.fs-home-card-img')
