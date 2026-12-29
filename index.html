@@ -770,6 +770,21 @@ footer{background:rgba(2,11,24,.97);border-top:1px solid var(--br2);padding:2rem
 <link rel="stylesheet" href="faststart-assets/growth-upgrade.css?v=20261209-interior3">
 <link rel="stylesheet" href="faststart-assets/ecosystem-upgrade.css?v=20261210-taxlogo">
 <link rel="stylesheet" href="/faststart-assets/color-icons.css?v=20261229-color2">
+<style>
+#tab-100000 .split-nav .sbtn {
+  position: relative;
+  padding-inline: 46px 6px;
+  overflow-wrap: anywhere;
+}
+#tab-100000 .gp-menu-icon {
+  position: absolute;
+  left: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  object-fit: contain;
+  pointer-events: none;
+}
+</style>
 <link rel="stylesheet" href="/faststart-assets/resource-gallery.css?v=20261229-gallery2">
 <script defer src="/faststart-assets/resource-gallery.js?v=20261229-gallery2"></script>
 </head>
@@ -5337,42 +5352,52 @@ Mike</p>
 
     <!-- 01 AI Genies -->
     <div class="sbtn active fs-palette-0" onclick="showSub('gp','aigenies',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/ai-genie.png" width="32" height="32" alt="" decoding="async">
       <div class="sbn">AI Genies</div><div class="sbs">Your AI Agent Team</div>
     </div>
     <!-- 02 Claude Code -->
     <div class="sbtn fs-palette-1" onclick="showSub('gp','claudecode',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/claudecode.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Claude Co-Work</div><div class="sbs">AI Thinking Partner</div>
     </div>
     <!-- 03 Dreams Cloud -->
     <div class="sbtn fs-palette-2" onclick="showSub('gp','dreamscloud',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/dreamscloud.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Dreams Cloud</div><div class="sbs">CRM &amp; Packages</div>
     </div>
     <!-- 04 Your Database -->
     <div class="sbtn fs-palette-3" onclick="showSub('gp','database',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/database.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Your Database</div><div class="sbs">Build Your Pipeline</div>
     </div>
     <!-- 05 Partner Program -->
     <div class="sbtn fs-palette-4" onclick="showSub('gp','partner',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/partner.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Partner Program</div><div class="sbs">Strategic Alliances</div>
     </div>
     <!-- 06 Engager Pro -->
     <div class="sbtn fs-palette-5" onclick="showSub('gp','engager',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/engager.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Engager Pro</div><div class="sbs">Facebook DM Automation</div>
     </div>
     <!-- 07 Sales Connector -->
     <div class="sbtn fs-palette-0" onclick="showSub('gp','salesconnector',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/salesconnector.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Sales Connector</div><div class="sbs">LinkedIn Outreach</div>
     </div>
     <!-- 08 AI Assistant -->
     <div class="sbtn fs-palette-1" onclick="showSub('gp','aiassistant',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/aiassistant.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">AI Assistant</div><div class="sbs">24/7 Power Team</div>
     </div>
     <!-- 09 Social Media -->
     <div class="sbtn fs-palette-2" onclick="showSub('gp','socialmedia',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/socialmedia.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Social Media</div><div class="sbs">Auto Post &amp; Grow</div>
     </div>
     <!-- 10 Craigslist -->
     <div class="sbtn fs-palette-3" onclick="showSub('gp','craigslist',this)">
+      <img class="gp-menu-icon" src="/assets/dbr-3d/growth/craigslist.webp" width="32" height="32" alt="" decoding="async">
       <div class="sbn">Craigslist</div><div class="sbs">Recruiting Explosion</div>
     </div>
 
@@ -5495,8 +5520,8 @@ Mike</p>
     <!-- PANEL 02 — CLAUDE CODE -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-claudecode">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-478" style="background:linear-gradient(135deg,#0D47A1,#1565C0);border:2px solid #42A5F5;color:#90CAF9;font-size:1.4rem">⚡</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/claudecode.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-479" style="color:#42A5F5">CLAUDE CO-WORK</h2>
           <div class="wsub">From Chatbot to AI Employee · 3 Pillars · Skills · Scheduled Tasks · Live Artifacts</div>
@@ -5646,8 +5671,8 @@ Mike</p>
     <!-- PANEL 03 — DREAMS CLOUD -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-dreamscloud">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-495" style="background:linear-gradient(135deg,#00695C,#004D40);border:2px solid #26A69A;color:#80CBC4;font-size:1.4rem">☁️</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/dreamscloud.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 style="color:var(--teal)">DREAMS CLOUD</h2>
           <div class="wsub">All-In-One CRM · Automation · Communication · Grow &amp; Scale</div>
@@ -5743,8 +5768,8 @@ Mike</p>
     <!-- PANEL 04 — YOUR DATABASE -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-database">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-501" style="background:linear-gradient(135deg,#1B5E20,#2E7D32);border:2px solid #66BB6A;color:#A5D6A7;font-size:1.4rem">🗄</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/database.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-502" style="color:#66BB6A">YOUR DATABASE</h2>
           <div class="wsub">Build Your Pipeline · 3 Sources · Zero Cold Calling Required</div>
@@ -5862,8 +5887,8 @@ Mike</p>
     <!-- PANEL 05 — PARTNER PROGRAM -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-partner">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-527" style="background:linear-gradient(135deg,#E65100,#BF360C);border:2px solid #FFA726;color:#FFCC80;font-size:1.4rem">🤝</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/partner.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-528" style="color:#FFA726">PARTNER PROGRAM</h2>
           <div class="wsub">Strategic Alliance Ecosystem · Partner. Grow. Dream Big.</div>
@@ -6014,8 +6039,8 @@ Mike</p>
     <!-- PANEL 06 — ENGAGER PRO -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-engager">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-553" style="background:linear-gradient(135deg,#1A237E,#283593);border:2px solid #5C6BC0;color:#9FA8DA;font-size:1.4rem">💬</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/engager.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-554" style="color:#7986CB">ENGAGER PRO</h2>
           <div class="wsub">AI-Powered Facebook DM Automation · Warm Prospects · Real Conversations · More Clients</div>
@@ -6123,8 +6148,8 @@ Mike</p>
     <!-- PANEL 07 — SALES CONNECTOR -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-salesconnector">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-575" style="background:linear-gradient(135deg,#0D47A1,#1565C0);border:2px solid #42A5F5;color:#90CAF9;font-size:1.4rem">🔗</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/salesconnector.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-576" style="color:#42A5F5">SALES CONNECTOR</h2>
           <div class="wsub">Supercharge Your LinkedIn Outreach · Find · Verify · Connect · Close</div>
@@ -6248,8 +6273,8 @@ Mike</p>
     <!-- PANEL 08 — AI ASSISTANT -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-aiassistant">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-601" style="background:linear-gradient(135deg,#00695C,#004D40);border:2px solid #26A69A;color:#80CBC4;font-size:1.4rem">🤖</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/aiassistant.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 style="color:var(--teal)">AI ASSISTANT</h2>
           <div class="wsub">Your 24/7 AI Power Team · Work Smarter · Automate More · Grow Faster</div>
@@ -6366,8 +6391,8 @@ Mike</p>
     <!-- PANEL 09 — SOCIAL MEDIA -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-socialmedia">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-609" style="background:linear-gradient(135deg,#880E4F,#AD1457);border:2px solid #F06292;color:#F8BBD9;font-size:1.4rem">📣</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/socialmedia.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 class="fs-legacy-610" style="color:#F06292">SOCIAL MEDIA</h2>
           <div class="wsub">Post Smarter · Grow Everywhere · One Platform · Every Network · Infinite Impact</div>
@@ -6495,8 +6520,8 @@ Mike</p>
     <!-- PANEL 10 — CRAIGSLIST -->
     <!-- ═══════════════════════════════════════════════ -->
     <div class="sub-panel" id="gp-craigslist">
-      <div class="wh fs-mini-hero">
-        <div class="wbadge fs-legacy-630" style="background:linear-gradient(135deg,#7B5E00,#5C4500);border:2px solid var(--gold);color:var(--gold);font-size:1.4rem">📋</div>
+      <div class="wh fs-mini-hero fs-color-hero">
+        <div class="wbadge fs-color-badge" aria-hidden="true"><img class="fs-color-icon" src="/assets/dbr-3d/growth/craigslist.webp" alt="" width="192" height="192" decoding="async"></div>
         <div class="wt">
           <h2 style="color:var(--gold)">CRAIGSLIST RECRUITING</h2>
           <div class="wsub">The Recruiting Explosion · 100+ Recruits Per Month · Proven System</div>
