@@ -1,6 +1,8 @@
-# Dreams Fast Start — Resources and Growth viewer
+# Dreams Fast Start — Training icons, Resources and Growth viewer
 
 The live site is the existing static GitHub Pages root at dreamsfaststart.com, served from index.html on main. Preserve all training content, calculator behavior, navigation destinations, supplied artwork, DBR color icons, footer, training.html, and the entire tpa/ subsite.
+
+Extend the existing colorful 3D icon treatment to the first six pages using the supplied transparent sprite: Home / Overview (house), Welcome (handshake), Week 1 tax credits (calendar and dollar), Week 2 business funding (bank), Week 3 health benefits (heart), and Week 4 AI agents (robot). Use all six in their sidebar entries and the corresponding five training-page overview headers. Preserve the Home globe, existing page headings, subjects, quiz behavior, and the five previously installed icons. Keep icons uncropped, transparent, clearly sized, responsive, and compatible with both themes and reduced motion.
 
 Resources must use compact responsive previews instead of enormous full-page images. Show the entire image without cropping. Keep every existing resource destination accessible with clear actions, allow preview enlargement, and stack cards on small screens without overflow. Maintain the navy, teal and gold brand with subtle colored card backgrounds and hover glow.
 
