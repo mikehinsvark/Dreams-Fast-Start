@@ -113,3 +113,54 @@ html[data-theme="light"] .fs-mini-hero.fs-color-hero .fs-color-badge {
   .fs-workspace .hdr-brand .hdr-shield { width: 28px; height: 36px; }
   .fs-workspace .hdr-brand .logo-main { font-size: 20px; }
 }
+/* Prospecting: supplied artwork in each subpage header and its existing submenu. */
+#tab-prospecting .split-nav .fs-prospecting-nav-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 8px;
+  min-height: 66px;
+}
+#tab-prospecting .fs-prospecting-nav-icon {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  max-width: none;
+  object-fit: contain;
+  padding: 1px;
+  border: 1px solid #6bbad241;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #18374a, #0c2239);
+  box-shadow: 0 2px 8px #02132226;
+}
+#tab-prospecting .fs-prospecting-nav-copy {
+  flex: 1 1 0;
+  min-width: 0;
+}
+#tab-prospecting .fs-prospecting-nav-copy .sbn,
+#tab-prospecting .fs-prospecting-nav-copy .sbs { overflow-wrap: anywhere; }
+.fs-color-hero.fs-prospecting-b2bbasics { --fs-icon-glow: 255, 180, 60; }
+.fs-color-hero.fs-prospecting-walktalk { --fs-icon-glow: 44, 229, 175; }
+.fs-color-hero.fs-prospecting-fivetypes { --fs-icon-glow: 183, 108, 255; }
+.fs-color-hero.fs-prospecting-productmap { --fs-icon-glow: 42, 197, 242; }
+.fs-color-hero.fs-prospecting-followup { --fs-icon-glow: 255, 203, 65; }
+.fs-color-hero.fs-prospecting-linkedin { --fs-icon-glow: 68, 150, 255; }
+.fs-color-hero.fs-prospecting-chamber { --fs-icon-glow: 39, 221, 202; }
+.fs-color-hero.fs-prospecting-targets { --fs-icon-glow: 255, 164, 58; }
+.fs-color-hero.fs-prospecting-database { --fs-icon-glow: 35, 223, 212; }
+.fs-color-hero.fs-prospecting-partnerprogram { --fs-icon-glow: 111, 140, 255; }
+.fs-color-hero.fs-prospecting-referrals { --fs-icon-glow: 191, 117, 255; }
+.fs-color-hero.fs-prospecting-rdleads { --fs-icon-glow: 54, 233, 139; }
+@media (max-width: 700px) {
+  .fs-mini-hero.fs-prospecting-hero .wt .sec-title {
+    font-size: clamp(22px, 5.5vw, 28px);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+  .fs-mini-hero.fs-prospecting-hero .wt .sec-tag {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
