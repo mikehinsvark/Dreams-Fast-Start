@@ -77,6 +77,9 @@ def static_contract():
     for card in cards:
         anchor = card if card.name == 'a' else card.select_one('a[href]')
         assert anchor['href'] == DESTINATIONS[card['data-destination']]
+    overview_children = list(week.select_one('#w5-overview').find_all(recursive=False))
+    banner = week.select_one('#w5-overview .w4-banner')
+    assert overview_children.index(cards[0]) < overview_children.index(banner) < overview_children.index(cards[1])
     assert len(week.select('#w5-overview .w4-themed-art')) == 2
     assert week.select('#w5-ai-leverage-lab .w4-themed-art') and week.select('#w5-humanos .w4-themed-art')
     for anchor in week.select('a[href]'):
@@ -111,7 +114,7 @@ def static_contract():
     for name, digest in FUNCTION_SHA.items():
         function = re.search(r'function ' + name + r'\([^\n]*\) \{.*?^\}', source, re.M | re.S)
         assert function and hashlib.sha256(function.group().encode()).hexdigest() == digest, name
-    assert soup.select_one('link[href="/faststart-assets/week4-rebuild.css?v=20261229-w4a"]')
+    assert soup.select_one('link[href="/faststart-assets/week4-rebuild.css?v=20261229-w4layout1"]')
     css = re.sub(r'/\*.*?\*/', '', (ROOT / 'faststart-assets/week4-rebuild.css').read_text(), flags=re.S)
     for selector in re.findall(r'([^{}]+)\{', css):
         selector = selector.strip()
