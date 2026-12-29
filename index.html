@@ -770,6 +770,8 @@ footer{background:rgba(2,11,24,.97);border-top:1px solid var(--br2);padding:2rem
 <link rel="stylesheet" href="faststart-assets/growth-upgrade.css?v=20261209-interior3">
 <link rel="stylesheet" href="faststart-assets/ecosystem-upgrade.css?v=20261210-taxlogo">
 <link rel="stylesheet" href="/faststart-assets/color-icons.css?v=20261229-color1">
+<link rel="stylesheet" href="/faststart-assets/resource-gallery.css?v=20261229-gallery1">
+<script defer src="/faststart-assets/resource-gallery.js?v=20261229-gallery1"></script>
 </head>
 <body class="fs-workspace">
 <a class="fs-skip" href="#main-workspace">Skip to training workspace</a>
@@ -3037,51 +3039,51 @@ footer{background:rgba(2,11,24,.97);border-top:1px solid var(--br2);padding:2rem
   <!-- ── RESOURCE CARDS ── -->
   <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">DBR Products &amp; Portfolio</div><div class="sdiv-line"></div></div>
 
-  <!-- Card 1: DBR Products Portfolio -->
-  <div style="margin-bottom:2.5rem">
-    <div style="font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem">DBR Products Portfolio</div>
-    <img src="resources-dbr-products-portfolio.png" alt="DBR Products Portfolio" style="width:100%;border-radius:10px;border:1px solid rgba(0,201,184,.2);display:block;box-shadow:0 8px 32px rgba(0,0,0,.4)">
-    <div style="margin-top:1rem;text-align:center">
-      <a class="fs-legacy-150" href="https://dreamsfaststart.com/dbrproducts.html" target="_blank" style="display:inline-block;padding:.7rem 2rem;background:rgba(0,201,184,.1);border:1px solid rgba(0,201,184,.5);border-radius:6px;color:rgba(0,201,184,.95);font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:all .2s" onmouseover="this.style.background='rgba(0,201,184,.2)';this.style.borderColor='rgba(0,201,184,.8)'" onmouseout="this.style.background='rgba(0,201,184,.1)';this.style.borderColor='rgba(0,201,184,.5)'">View DBR Products Portfolio →</a>
-    </div>
+  <p class="fs-resource-hint">Browse the previews below. Select “Enlarge image” to read the full artwork, or open the resource directly.</p>
+  <div class="fs-resource-grid fs-resource-portfolios">
+    <article class="fs-resource-card">
+      <h3>DBR Products Portfolio</h3>
+      <button class="fs-resource-preview" type="button" onclick="fsResourceOpen(0,this)" aria-label="Enlarge DBR Products Portfolio">
+        <img src="resources-dbr-products-portfolio.png" alt="DBR Products Portfolio" loading="lazy" decoding="async">
+        <span class="fs-resource-enlarge" aria-hidden="true">⤢ Enlarge image</span>
+      </button>
+      <div class="fs-resource-actions"><a class="fs-resource-link" href="https://dreamsfaststart.com/dbrproducts.html" target="_blank" rel="noopener noreferrer">View DBR Products Portfolio →</a></div>
+    </article>
+    <article class="fs-resource-card">
+      <h3>DBR Business Portfolio</h3>
+      <button class="fs-resource-preview" type="button" onclick="fsResourceOpen(1,this)" aria-label="Enlarge DBR Business Portfolio">
+        <img src="resources-dbr-business-portfolio.png" alt="DBR Business Portfolio" loading="lazy" decoding="async">
+        <span class="fs-resource-enlarge" aria-hidden="true">⤢ Enlarge image</span>
+      </button>
+      <div class="fs-resource-actions"><a class="fs-resource-link" href="https://dreamsfaststart.com/portfolio.html" target="_blank" rel="noopener noreferrer">View DBR Business Portfolio →</a></div>
+    </article>
   </div>
-
-  <!-- Card 2: DBR Business Portfolio -->
-  <div style="margin-bottom:2.5rem">
-    <div style="font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem">DBR Business Portfolio</div>
-    <img src="resources-dbr-business-portfolio.png" alt="DBR Business Portfolio" style="width:100%;border-radius:10px;border:1px solid rgba(0,201,184,.2);display:block;box-shadow:0 8px 32px rgba(0,0,0,.4)">
-    <div style="margin-top:1rem;text-align:center">
-      <a class="fs-legacy-151" href="https://dreamsfaststart.com/portfolio.html" target="_blank" style="display:inline-block;padding:.7rem 2rem;background:rgba(0,201,184,.1);border:1px solid rgba(0,201,184,.5);border-radius:6px;color:rgba(0,201,184,.95);font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:all .2s" onmouseover="this.style.background='rgba(0,201,184,.2)';this.style.borderColor='rgba(0,201,184,.8)'" onmouseout="this.style.background='rgba(0,201,184,.1)';this.style.borderColor='rgba(0,201,184,.5)'">View DBR Business Portfolio →</a>
-    </div>
-  </div>
-
   <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">Training Resources</div><div class="sdiv-line"></div></div>
-
-  <!-- Card 3: Claude AI Guide (full width) -->
-  <div style="margin-bottom:2.5rem">
-    <div style="font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem">Your Complete Guide to Claude AI</div>
-    <img src="resources-claude-ai-guide.png" alt="Your Complete Guide to Claude AI" style="width:100%;border-radius:10px;border:1px solid rgba(0,201,184,.2);display:block;box-shadow:0 8px 32px rgba(0,0,0,.4)">
-    <div style="margin-top:1rem;text-align:center">
-      <a class="fs-legacy-152" href="https://claude.ai/public/artifacts/0113f1c9-aa34-4bf9-9b67-a4496c4ebee3" target="_blank" style="display:inline-block;padding:.7rem 2rem;background:rgba(0,201,184,.1);border:1px solid rgba(0,201,184,.5);border-radius:6px;color:rgba(0,201,184,.95);font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:all .2s" onmouseover="this.style.background='rgba(0,201,184,.2)';this.style.borderColor='rgba(0,201,184,.8)'" onmouseout="this.style.background='rgba(0,201,184,.1)';this.style.borderColor='rgba(0,201,184,.5)'">Open Claude AI Guide →</a>
-    </div>
-  </div>
-
-  <!-- Cards 4+5: AI Agent Command Center + DBR Master Folder (side by side) -->
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-bottom:2.5rem">
-    <div>
-      <div style="font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem">AI Agent Command Center</div>
-      <img src="resources-dbr-command-center.png" alt="AI Agent Command Center" style="width:100%;border-radius:10px;border:1px solid rgba(0,201,184,.2);display:block;box-shadow:0 8px 32px rgba(0,0,0,.4)">
-      <div style="margin-top:.8rem;text-align:center">
-        <a class="fs-legacy-153" href="https://claude.ai/public/artifacts/6169d262-320e-42cf-83ba-1a3e15d5585b" target="_blank" style="display:inline-block;padding:.6rem 1.4rem;background:rgba(0,201,184,.1);border:1px solid rgba(0,201,184,.5);border-radius:6px;color:rgba(0,201,184,.95);font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:all .2s" onmouseover="this.style.background='rgba(0,201,184,.2)';this.style.borderColor='rgba(0,201,184,.8)'" onmouseout="this.style.background='rgba(0,201,184,.1)';this.style.borderColor='rgba(0,201,184,.5)'">Open Command Center →</a>
-      </div>
-    </div>
-    <div>
-      <div style="font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem">DBR Master Folder</div>
-      <img src="resources-dbr-master-folder.png" alt="DBR Master Folder" style="width:100%;border-radius:10px;border:1px solid rgba(0,201,184,.2);display:block;box-shadow:0 8px 32px rgba(0,0,0,.4)">
-      <div style="margin-top:.8rem;text-align:center">
-        <a class="fs-legacy-154" href="https://drive.google.com/drive/u/0/folders/1fKqCTD-TFj8qY9ro6sIAoiyxxoddZyWa" target="_blank" style="display:inline-block;padding:.6rem 1.4rem;background:rgba(0,201,184,.1);border:1px solid rgba(0,201,184,.5);border-radius:6px;color:rgba(0,201,184,.95);font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:all .2s" onmouseover="this.style.background='rgba(0,201,184,.2)';this.style.borderColor='rgba(0,201,184,.8)'" onmouseout="this.style.background='rgba(0,201,184,.1)';this.style.borderColor='rgba(0,201,184,.5)'">Open Master Folder →</a>
-      </div>
-    </div>
+  <div class="fs-resource-grid fs-resource-training">
+    <article class="fs-resource-card">
+      <h3>Your Complete Guide to Claude AI</h3>
+      <button class="fs-resource-preview" type="button" onclick="fsResourceOpen(2,this)" aria-label="Enlarge Your Complete Guide to Claude AI">
+        <img src="resources-claude-ai-guide.png" alt="Your Complete Guide to Claude AI" loading="lazy" decoding="async">
+        <span class="fs-resource-enlarge" aria-hidden="true">⤢ Enlarge image</span>
+      </button>
+      <div class="fs-resource-actions"><a class="fs-resource-link" href="https://claude.ai/public/artifacts/0113f1c9-aa34-4bf9-9b67-a4496c4ebee3" target="_blank" rel="noopener noreferrer">Open Claude AI Guide →</a></div>
+    </article>
+    <article class="fs-resource-card">
+      <h3>AI Agent Command Center</h3>
+      <button class="fs-resource-preview" type="button" onclick="fsResourceOpen(3,this)" aria-label="Enlarge AI Agent Command Center">
+        <img src="resources-dbr-command-center.png" alt="AI Agent Command Center" loading="lazy" decoding="async">
+        <span class="fs-resource-enlarge" aria-hidden="true">⤢ Enlarge image</span>
+      </button>
+      <div class="fs-resource-actions"><a class="fs-resource-link" href="https://claude.ai/public/artifacts/6169d262-320e-42cf-83ba-1a3e15d5585b" target="_blank" rel="noopener noreferrer">Open Command Center →</a></div>
+    </article>
+    <article class="fs-resource-card">
+      <h3>DBR Master Folder</h3>
+      <button class="fs-resource-preview" type="button" onclick="fsResourceOpen(4,this)" aria-label="Enlarge DBR Master Folder">
+        <img src="resources-dbr-master-folder.png" alt="DBR Master Folder" loading="lazy" decoding="async">
+        <span class="fs-resource-enlarge" aria-hidden="true">⤢ Enlarge image</span>
+      </button>
+      <div class="fs-resource-actions"><a class="fs-resource-link" href="https://drive.google.com/drive/u/0/folders/1fKqCTD-TFj8qY9ro6sIAoiyxxoddZyWa" target="_blank" rel="noopener noreferrer">Open Master Folder →</a></div>
+    </article>
   </div>
 
   <!-- Featured cards 16–18: new DBR business tools -->
@@ -5243,60 +5245,60 @@ Mike</p>
 <div class="gp-gallery-section">
 
   <!-- Cover Hero -->
-  <div class="gp-cover-hero" onclick="gpLbOpen(0)">
+  <div class="gp-cover-hero" onclick="gpLbOpen(0,this)">
     <img src="faststart-assets/growth-plan-banner.png" alt="Dreams Growth Plan — AI Genies, Claude Code, Dreams Cloud, Your Database, and Partner Program">
     <div class="gp-cover-overlay">
       <div class="gp-cover-label">
         <span>DBR Growth Plan · Dreams Business Resources</span>
         Dreams Growth Plan
       </div>
-      <button class="gp-cover-expand" onclick="event.stopPropagation();gpLbOpen(0)">⤢ View Full Size</button>
+      <button class="gp-cover-expand" onclick="event.stopPropagation();gpLbOpen(0,this)">⤢ View Full Size</button>
     </div>
   </div>
 
   <!-- Thumbnail Grid -->
   <div class="gp-thumbs-header">
     <div class="gp-thumbs-title">📸 All Resources — Click to Enlarge</div>
-    <div class="gp-thumbs-count">All 9 shown below</div>
+    <div class="gp-thumbs-count">9 images · Overview + 8 guides</div>
   </div>
   <div class="gp-thumbs-grid">
     
-    <div class="gp-thumb" onclick="gpLbOpen(1)" title="DBR Fast Start — AI Agent Team Setup">
+    <div class="gp-thumb" onclick="gpLbOpen(1,this)" title="DBR Fast Start — AI Agent Team Setup">
       <img src="images/growth-plan/gp-02-faststart.png" alt="DBR Fast Start" loading="lazy">
       <div class="gp-thumb-num">01</div>
       <div class="gp-thumb-label">DBR Fast Start<br>AI Agent Team Setup</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(2)" title="Dreams Cloud CRM — GoHighLevel Platform">
+    <div class="gp-thumb" onclick="gpLbOpen(2,this)" title="Dreams Cloud CRM — GoHighLevel Platform">
       <img src="images/growth-plan/gp-03-dreamscloud.png" alt="Dreams Cloud CRM" loading="lazy">
       <div class="gp-thumb-num">02</div>
       <div class="gp-thumb-label">Dreams Cloud CRM<br>GoHighLevel Platform</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(3)" title="Engager Pro — Facebook DM Automation">
+    <div class="gp-thumb" onclick="gpLbOpen(3,this)" title="Engager Pro — Facebook DM Automation">
       <img src="images/growth-plan/gp-04-engagerpro.png" alt="Engager Pro" loading="lazy">
       <div class="gp-thumb-num">03</div>
       <div class="gp-thumb-label">Engager Pro<br>Facebook DM Automation</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(4)" title="Dreams Partner Program — Partner. Grow. Dream Big.">
+    <div class="gp-thumb" onclick="gpLbOpen(4,this)" title="Dreams Partner Program — Partner. Grow. Dream Big.">
       <img src="images/growth-plan/gp-05-partnerprogram.png" alt="Dreams Partner Program" loading="lazy">
       <div class="gp-thumb-num">04</div>
       <div class="gp-thumb-label">Dreams Partner Program<br>Partner. Grow. Dream Big.</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(5)" title="Sales Connector — LinkedIn Outreach">
+    <div class="gp-thumb" onclick="gpLbOpen(5,this)" title="Sales Connector — LinkedIn Outreach">
       <img src="images/growth-plan/gp-06-salesconnector.png" alt="Sales Connector" loading="lazy">
       <div class="gp-thumb-num">05</div>
       <div class="gp-thumb-label">Sales Connector<br>LinkedIn Outreach</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(6)" title="DBR AI Assistants — Your 24/7 AI Power Team">
+    <div class="gp-thumb" onclick="gpLbOpen(6,this)" title="DBR AI Assistants — Your 24/7 AI Power Team">
       <img src="images/growth-plan/gp-07-aiassistants.png" alt="DBR AI Assistants" loading="lazy">
       <div class="gp-thumb-num">06</div>
       <div class="gp-thumb-label">DBR AI Assistants<br>Your 24/7 AI Power Team</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(7)" title="Social Media — Auto Post & Manage">
+    <div class="gp-thumb" onclick="gpLbOpen(7,this)" title="Social Media — Auto Post & Manage">
       <img src="images/growth-plan/gp-08-socialmedia.png" alt="Social Media" loading="lazy">
       <div class="gp-thumb-num">07</div>
       <div class="gp-thumb-label">Social Media<br>Auto Post & Manage</div>
     </div>
-    <div class="gp-thumb" onclick="gpLbOpen(8)" title="Craigslist — Recruiting Playbook">
+    <div class="gp-thumb" onclick="gpLbOpen(8,this)" title="Craigslist — Recruiting Playbook">
       <img src="images/growth-plan/gp-09-craigslist.png" alt="Craigslist" loading="lazy">
       <div class="gp-thumb-num">08</div>
       <div class="gp-thumb-label">Craigslist<br>Recruiting Playbook</div>
@@ -5305,83 +5307,29 @@ Mike</p>
 
 </div><!-- end gp-gallery-section -->
 
-<!-- GP LIGHTBOX -->
-<div class="gp-lightbox" id="gp-lightbox" onclick="gpLbCheckClose(event)">
-  <div class="gp-lb-header">
-    <div class="gp-lb-title" id="gp-lb-title">DBR Growth Plan</div>
-    <div class="gp-lb-counter" id="gp-lb-counter">1 / 9</div>
-    <button class="gp-lb-close" onclick="gpLbClose()">✕</button>
-  </div>
-  <div class="gp-lb-body">
-    <div class="gp-lb-img-wrap" id="gp-lb-img-wrap">
-      <img id="gp-lb-img-0" src="images/growth-plan/gp-01-cover.png" alt="DBR Growth Plan" style="display:block;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-1" src="images/growth-plan/gp-02-faststart.png" alt="DBR Fast Start" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-2" src="images/growth-plan/gp-03-dreamscloud.png" alt="Dreams Cloud CRM" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-3" src="images/growth-plan/gp-04-engagerpro.png" alt="Engager Pro" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-4" src="images/growth-plan/gp-05-partnerprogram.png" alt="Dreams Partner Program" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-5" src="images/growth-plan/gp-06-salesconnector.png" alt="Sales Connector" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-6" src="images/growth-plan/gp-07-aiassistants.png" alt="DBR AI Assistants" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-7" src="images/growth-plan/gp-08-socialmedia.png" alt="Social Media" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-<img id="gp-lb-img-8" src="images/growth-plan/gp-09-craigslist.png" alt="Craigslist" style="display:none;max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.8)">
-
+<!-- Shared Growth / Resources image viewer; moved outside tab containers by workspace.js. -->
+<div class="gp-lightbox fs-image-viewer" id="gp-lightbox" role="dialog" aria-modal="true" aria-labelledby="gp-lb-title" aria-hidden="true">
+  <header class="gp-lb-header">
+    <button type="button" class="fs-viewer-back" onclick="gpLbClose()">← <span id="gp-lb-back-label">Back to Growth</span></button>
+    <div class="fs-viewer-heading">
+      <h2 class="gp-lb-title" id="gp-lb-title">Growth Plan</h2>
+      <p class="gp-lb-counter" id="gp-lb-counter" aria-live="polite" aria-atomic="true">1 of 9</p>
     </div>
+    <button type="button" class="gp-lb-close" onclick="gpLbClose()" aria-label="Close image viewer">✕ <span>Close</span></button>
+  </header>
+  <div class="gp-lb-body" id="gp-lb-stage" tabindex="0" aria-label="Image preview. Use Zoom in for readable detail and scroll to explore.">
+    <div class="gp-lb-img-wrap" id="gp-lb-img-wrap"><img id="gp-lb-image" alt=""></div>
   </div>
-  <button class="gp-lb-prev" onclick="gpLbPrev()">‹</button>
-  <button class="gp-lb-next" onclick="gpLbNext()">›</button>
-  <div class="gp-lb-dots">
-    <button class="gp-lb-dot active" onclick="gpLbGoTo(0)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(1)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(2)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(3)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(4)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(5)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(6)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(7)"></button>
-<button class="gp-lb-dot" onclick="gpLbGoTo(8)"></button>
-  </div>
+  <footer class="fs-viewer-footer">
+    <nav class="fs-viewer-controls" aria-label="Image controls">
+      <button type="button" class="gp-lb-prev" onclick="gpLbPrev()" aria-label="Previous image">← <span>Previous</span></button>
+      <button type="button" class="fs-viewer-zoom" id="gp-lb-zoom" onclick="fsViewerZoom()" aria-pressed="false">＋ Zoom in</button>
+      <button type="button" class="gp-lb-next" onclick="gpLbNext()" aria-label="Next image"><span>Next</span> →</button>
+    </nav>
+    <nav class="gp-lb-dots" id="gp-lb-thumbnails" aria-label="Choose an image"></nav>
+    <p class="fs-viewer-help">Select a thumbnail to jump to an image · Arrow keys to browse · Esc to return</p>
+  </footer>
 </div>
-
-<script>
-// ── GP Lightbox ──
-var _gpLbIdx = 0;
-var _gpLbImgs = [0, 1, 2, 3, 4, 5, 6, 7, 8];
-var _gpLbTitles = ['DBR Growth Plan — Complete System Overview', 'DBR Fast Start — AI Agent Team Setup', 'Dreams Cloud CRM — GoHighLevel Platform', 'Engager Pro — Facebook DM Automation', 'Dreams Partner Program — Partner. Grow. Dream Big.', 'Sales Connector — LinkedIn Outreach', 'DBR AI Assistants — Your 24/7 AI Power Team', 'Social Media — Auto Post & Manage', 'Craigslist — Recruiting Playbook'];
-var _gpLbTotal = 9;
-
-function gpLbOpen(idx) {
-  _gpLbIdx = idx;
-  gpLbShow();
-  document.getElementById('gp-lightbox').classList.add('active');
-  document.body.style.overflow = 'hidden';
-}
-function gpLbClose() {
-  document.getElementById('gp-lightbox').classList.remove('active');
-  document.body.style.overflow = '';
-}
-function gpLbCheckClose(e) {
-  if (e.target === document.getElementById('gp-lightbox')) gpLbClose();
-}
-function gpLbShow() {
-  for (var i=0;i<_gpLbTotal;i++) {
-    var el = document.getElementById('gp-lb-img-'+i);
-    if(el) el.style.display = (i===_gpLbIdx)?'block':'none';
-  }
-  document.getElementById('gp-lb-title').textContent = _gpLbTitles[_gpLbIdx];
-  document.getElementById('gp-lb-counter').textContent = (_gpLbIdx+1)+' / '+_gpLbTotal;
-  var dots = document.querySelectorAll('.gp-lb-dot');
-  dots.forEach(function(d,i){ d.classList.toggle('active', i===_gpLbIdx); });
-}
-function gpLbNext() { _gpLbIdx = (_gpLbIdx+1)%_gpLbTotal; gpLbShow(); }
-function gpLbPrev() { _gpLbIdx = (_gpLbIdx-1+_gpLbTotal)%_gpLbTotal; gpLbShow(); }
-function gpLbGoTo(i) { _gpLbIdx=i; gpLbShow(); }
-document.addEventListener('keydown', function(e) {
-  var lb = document.getElementById('gp-lightbox');
-  if (!lb || !lb.classList.contains('active')) return;
-  if (e.key==='ArrowRight'||e.key==='ArrowDown') gpLbNext();
-  if (e.key==='ArrowLeft'||e.key==='ArrowUp') gpLbPrev();
-  if (e.key==='Escape') gpLbClose();
-});
-</script>
 
 <button class="mob-subnav-btn" onclick="toggleSubNav(this)">☰ Sections ▾</button>
 <div class="split">
