@@ -164,3 +164,99 @@ html[data-theme="light"] .fs-mini-hero.fs-color-hero .fs-color-badge {
     line-height: 1.6;
   }
 }
+
+/* Home: use the same supplied artwork as the sidebar, without changing the globe. */
+#tab-home #globe-bottom-nav .fs-tile-icon.fs-home-color-tile {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 75%, #35c6d526, transparent 76%), linear-gradient(145deg, #12334a, #091d31);
+}
+#tab-home .fs-home-tile-img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  max-width: none;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px #02112440);
+}
+#tab-home .fs-home-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+}
+#tab-home .fs-home-card-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border: 1px solid #6bbad256;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #18374a, #0c2239);
+  box-shadow: 0 3px 10px #02132226;
+}
+#tab-home .fs-home-card-img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  max-width: none;
+  object-fit: contain;
+}
+#tab-home .fs-home-card-title { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+
+/* Growth: all ten section entries and their matching, unchanged-text headers. */
+#tab-100000 .split-nav .fs-growth-nav-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 8px;
+  min-height: 66px;
+}
+#tab-100000 .fs-growth-nav-icon {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  max-width: none;
+  object-fit: contain;
+  padding: 1px;
+  border: 1px solid #6bbad241;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #18374a, #0c2239);
+  box-shadow: 0 2px 8px #02132226;
+}
+#tab-100000 .fs-growth-nav-copy { flex: 1 1 0; min-width: 0; }
+#tab-100000 .fs-growth-nav-copy .sbn,
+#tab-100000 .fs-growth-nav-copy .sbs { overflow-wrap: anywhere; }
+.fs-color-hero.fs-growth-aigenies { --fs-icon-glow: 186, 116, 255; }
+.fs-color-hero.fs-growth-claudecode { --fs-icon-glow: 255, 157, 46; }
+.fs-color-hero.fs-growth-dreamscloud { --fs-icon-glow: 33, 226, 231; }
+.fs-color-hero.fs-growth-database { --fs-icon-glow: 59, 235, 124; }
+.fs-color-hero.fs-growth-partner { --fs-icon-glow: 255, 201, 62; }
+.fs-color-hero.fs-growth-engager { --fs-icon-glow: 67, 150, 255; }
+.fs-color-hero.fs-growth-salesconnector { --fs-icon-glow: 99, 168, 255; }
+.fs-color-hero.fs-growth-aiassistant { --fs-icon-glow: 45, 232, 211; }
+.fs-color-hero.fs-growth-socialmedia { --fs-icon-glow: 255, 85, 186; }
+.fs-color-hero.fs-growth-craigslist { --fs-icon-glow: 216, 151, 255; }
+@media (prefers-reduced-motion: no-preference) {
+  #tab-home .fs-home-tile-img,
+  #tab-home .fs-home-card-img { transition: transform 180ms ease, filter 180ms ease; }
+  #tab-home .gbn:hover .fs-home-tile-img,
+  #tab-home .fs-home-color-card:hover .fs-home-card-img {
+    transform: translateY(-2px) scale(1.04);
+    filter: drop-shadow(0 3px 8px #37d8e577);
+  }
+}
+@media (max-width: 1000px) {
+  #tab-100000 .fs-growth-hero .fs-color-badge { width: 92px; height: 92px; flex-basis: 92px; border-radius: 22px; }
+}
+@media (max-width: 700px) {
+  #tab-100000 .fs-growth-hero .fs-color-badge { width: 72px; height: 72px; flex-basis: 72px; border-radius: 18px; }
+}
+@media (max-width: 360px) {
+  #tab-100000 .fs-growth-hero .fs-color-badge { width: 58px; height: 64px; flex-basis: 58px; }
+  #tab-home .fs-home-card-heading { gap: 9px; }
+}
