@@ -1,0 +1,58 @@
+{
+  "welcome": {
+    "sourceFile": "2027busplan111.png",
+    "sourceSHA256": "36dedc957a94a506a0c7ff59787fe32149024b900f7b39c4e18329c17962ce9b",
+    "width": 1279,
+    "height": 720,
+    "webpSHA256": "0d05a1192042f668d95a2db12744008f286679fafa3dfa7b56b1efc53d82c7df"
+  },
+  "rdtraining": {
+    "sourceFile": "randd2027.png",
+    "sourceSHA256": "5ac1683e4bbf94be4aba4964893d126d38d5c44f2a3eda69fde78730486ed8ee",
+    "width": 1279,
+    "height": 720,
+    "webpSHA256": "08e2bd1630ad65815bb4837c2dca1d4d05c96df096e6869eacdfd6b7ac2f961e"
+  },
+  "funding": {
+    "sourceFile": "bb2027.png",
+    "sourceSHA256": "996b2ddd75a20d2876e1550e705d05caa9747551e8b889aabf952204e5b75c4b",
+    "width": 1280,
+    "height": 720,
+    "webpSHA256": "c1676ef95135a569042827e105982b572884dc47332d737e186e135eb548e480"
+  },
+  "quantum": {
+    "sourceFile": "quantum2027.png",
+    "sourceSHA256": "15fcd6b3dd142ddad97fdb9b6c4b49dfed916fe348aac082e553715804b7a1be",
+    "width": 1280,
+    "height": 720,
+    "webpSHA256": "d3aac130ad99cdbedf7cbd3bf76807d0c8f1567b7d049dc506e8bede9e06e2d5"
+  },
+  "prospecting": {
+    "sourceFile": "prospecting2027.png",
+    "sourceSHA256": "073278eb7782b6d9637eb9e4f2dcdd8b78a882ad80d97283417c32ebac490aed",
+    "width": 1280,
+    "height": 720,
+    "webpSHA256": "c5792ae5e01d202955390329718d89399579a186a506898a84d08e97f6a1d4cd"
+  },
+  "bundle": {
+    "sourceFile": "DreamsCloudAIecosystemhero-2.png",
+    "sourceSHA256": "8a3ed29f96cc39b403ca16a6352ca00c53da793c81cef917480ab6a27448f647",
+    "width": 1672,
+    "height": 941,
+    "webpSHA256": "d78f5937394c4a89a99153b0602ac908f7e60a08e0ff95a3b9d82ea5f5159186"
+  },
+  "compensation": {
+    "sourceFile": "2027agencygrowthhero-1.png",
+    "sourceSHA256": "3b3cdd942cf3b1e1169e87e5af646621a6480c8dfb42d02c38d9e4c43bb52c80",
+    "width": 1837,
+    "height": 856,
+    "webpSHA256": "76fd1ca3390f299060610fb8808d6df62f5e4388d25a68960849ea3ddbe52317"
+  },
+  "resources": {
+    "sourceFile": "resources2027.png",
+    "sourceSHA256": "42d46e50c154fdd6cb596bd545f83f0042e32cd726a34f1fcd08221c707d4e41",
+    "width": 1279,
+    "height": 720,
+    "webpSHA256": "c018dcaf1b46ffa7bff20c701a15b4f1fef3229b2486cc022037e003d6436e7e"
+  }
+}
