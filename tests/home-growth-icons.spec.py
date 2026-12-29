@@ -41,6 +41,10 @@ def digest(value):
 def snapshot(markup, allow_growth=False):
     """Preserve source copy/structure while permitting only the ten routing literals."""
     soup = BeautifulSoup(markup, 'html.parser')
+    # Additive destination cards have dedicated layout/link/preservation tests.
+    # Continue comparing every original lesson, link and handler to the fixture.
+    for card in soup.select('.fs-featured-destination'):
+        card.decompose()
     scripts, routes = [], []
     for script in soup.select('script'):
         code = script.get_text()

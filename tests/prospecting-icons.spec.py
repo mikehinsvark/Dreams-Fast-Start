@@ -64,7 +64,7 @@ def content_text(markup):
     soup = BeautifulSoup(str(markup), 'html.parser')
     for node in soup.select(
             'script,style,.wbadge,.fs-color-badge,.fs-icon-label,'
-            '#ch-lightbox,#gp-lightbox'):
+            '#ch-lightbox,#gp-lightbox,.fs-featured-destination'):
         node.decompose()
     return normalized(soup.get_text(' ', strip=True))
 
