@@ -17,8 +17,11 @@
     ['images/growth-plan/gp-08-socialmedia.png', 'Social Media — Auto Post & Manage'],
     ['images/growth-plan/gp-09-craigslist.png', 'Craigslist — Recruiting Playbook']
   ];
+  growth.forEach(function (item) {
+    item[2] = 'faststart-assets/gallery-previews/' + item[0].split('/').pop().replace(/\.png$/, '.webp');
+  });
   var resources = Array.from(document.querySelectorAll('#tab-calc .fs-resource-preview img')).map(function (img) {
-    return [img.getAttribute('src'), img.alt];
+    return [img.getAttribute('data-full-src') || img.getAttribute('src'), img.alt, img.getAttribute('src')];
   });
   var items = growth, index = 0, opener = null, oldOverflow = '', savedX = 0, savedY = 0;
   var active = false, zoomed = false, touchStart = null;
@@ -60,7 +63,7 @@
       button.setAttribute('aria-label', 'View image ' + (i + 1) + ': ' + item[1]);
       button.title = item[1];
       var thumb = document.createElement('img');
-      thumb.src = item[0];
+      thumb.src = item[2] || item[0];
       thumb.alt = '';
       var number = document.createElement('span');
       number.textContent = String(i + 1);

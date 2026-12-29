@@ -48,6 +48,8 @@ with sync_playwright() as p:
             page.wait_for_selector('#gp-lightbox.active')
             assert page.locator('#gp-lb-counter').inner_text() == '3 of 5'
             assert page.locator('#gp-lb-back-label').inner_text() == 'Back to Resources'
+            assert page.locator('#gp-lb-image').get_attribute('src') == 'resources-claude-ai-guide.png'
+            assert all(img.get_attribute('src').endswith('.webp') for img in page.locator('#gp-lb-thumbnails img').all())
             page.locator('.gp-lb-next').click()
             assert page.locator('#gp-lb-title').inner_text() == 'AI Agent Command Center'
             page.locator('.fs-viewer-back').click()
@@ -118,7 +120,7 @@ with sync_playwright() as p:
     # Persisted light-mode must remain legible after a real page reload.
     page.evaluate("localStorage.setItem('dbr-faststart-theme','light')")
     page.goto(BASE + '#growth-plan', wait_until='networkidle')
-    page.evaluate("document.documentElement.dataset.theme='light'")
+    assert page.evaluate('document.documentElement.dataset.theme') == 'light'
     page.locator('.gp-cover-expand').click()
     assert page.locator('#gp-lb-counter').inner_text() == '1 of 9'
     page.locator('.gp-lb-close').click()
