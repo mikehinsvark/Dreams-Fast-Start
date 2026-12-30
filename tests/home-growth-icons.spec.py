@@ -17,6 +17,7 @@ import sys
 from bs4 import BeautifulSoup
 from playwright.sync_api import expect, sync_playwright
 from week4_legacy_normalization import normalize_week4_for_legacy
+from sales_handouts_normalization import normalize_training_library_for_legacy
 
 BASE = urldefrag(sys.argv[1] if len(sys.argv) > 1 else 'http://127.0.0.1:8081/')[0]
 FIXTURE = Path(__file__).parent / 'fixtures/home-growth-icons-baseline.json'
@@ -41,7 +42,7 @@ def digest(value):
 
 def snapshot(markup, allow_growth=False):
     """Preserve source copy/structure while permitting only the ten routing literals."""
-    soup = BeautifulSoup(normalize_week4_for_legacy(markup), 'html.parser')
+    soup = BeautifulSoup(normalize_training_library_for_legacy(normalize_week4_for_legacy(markup)), 'html.parser')
     # Additive destination cards have dedicated layout/link/preservation tests.
     # Continue comparing every original lesson, link and handler to the fixture.
     for card in soup.select('.fs-featured-destination'):
